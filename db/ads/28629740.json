@@ -1,0 +1,108 @@
+{
+ "ad_id": 28629740,
+ "boat_class": "Hyttbåt",
+ "changed_ts": 1795951730000,
+ "dealer_segment": "Privat",
+ "extraction": {
+  "boat_year": 1988,
+  "boat_year_source": "spec",
+  "engine_hours": 32,
+  "engine_hp": 80.0,
+  "engine_hp_source": "rule:text",
+  "engine_maker": "Honda",
+  "engine_stroke": null,
+  "engine_type": "outboard",
+  "engine_type_evidence": null,
+  "engine_type_source": "rule:spec",
+  "engine_year": 2023,
+  "engine_year_est": null,
+  "engine_year_est_reason": null,
+  "engine_year_evidence": "Honda 80 hk 2023 + trailer ingår!.",
+  "engine_year_source": "rule:text",
+  "equipment": {
+   "ekolod": {
+    "evidence": "*Garmin ekolod",
+    "included": true
+   },
+   "hydraulstyrning": {
+    "evidence": "* Ny hydraulstyrning",
+    "included": true
+   },
+   "kapell": {
+    "evidence": "* Kapell finns, men behöver sys",
+    "included": true
+   },
+   "trailer": {
+    "evidence": "Kan även säljas lite billigare utan trailer.",
+    "included": false
+   }
+  },
+  "hull": "cabin",
+  "hull_certain": true,
+  "hull_evidence": "Båttyp: Hyttbåt",
+  "hull_source": "rule:spec",
+  "llm_reasons": [],
+  "needs_llm": false,
+  "red_flags": [],
+  "rules_version": 8,
+  "swap_offered": false
+ },
+ "first_seen": "2026-11-30T08:02:51+00:00",
+ "found_by": [
+  "kategori",
+  "Flipper 575"
+ ],
+ "heading": "Flipper 575 – Honda 80 hk 2023 + trailer ingår!",
+ "image": "https://images.blocketcdn.se/dynamic/default/item/28629740/fde407e7-8bc1-4061-a098-354ec22c242d",
+ "image_urls": [
+  "https://images.blocketcdn.se/dynamic/default/item/28629740/fde407e7-8bc1-4061-a098-354ec22c242d",
+  "https://images.blocketcdn.se/dynamic/default/item/28629740/7267d8e0-1e87-4d3b-bb79-5442077f9073",
+  "https://images.blocketcdn.se/dynamic/default/item/28629740/c393e495-af22-4b87-81ef-d0483d145b0f",
+  "https://images.blocketcdn.se/dynamic/default/item/28629740/b443f6f4-57e4-4c50-9c8e-35f9749aff3a",
+  "https://images.blocketcdn.se/dynamic/default/item/28629740/89057fef-dfa1-4654-86b7-9139d03c6afc"
+ ],
+ "last_seen": "2026-11-30T08:02:51+00:00",
+ "lat": 59.61,
+ "length_ft": 18,
+ "location": "Lindesberg",
+ "lon": 15.21,
+ "make": "Flipper",
+ "max_speed": 40,
+ "motor_fuel": "Bensin",
+ "motor_size": 80.0,
+ "motor_type": "Utombordare",
+ "organisation_name": null,
+ "page": {
+  "description_chars": 1133,
+  "fetched_ts": 1796025984013,
+  "text_sha": "2c925aeb113dc56d"
+ },
+ "price": 89900,
+ "price_history": [
+  {
+   "date": "2026-11-30",
+   "price": 89900
+  }
+ ],
+ "specs": {
+  "Bredd": "215 cm",
+  "Båtens plats": "Sverige",
+  "Drivmedel": "Bensin",
+  "Färg": "Gul",
+  "Längd i fot": "18 fot",
+  "Modell": "575",
+  "Modellår": "1988",
+  "Motorstorlek": "80 hk",
+  "Motortillverkare": "Honda",
+  "Motortyp": "Utombordare",
+  "Märke": "Flipper",
+  "Skrovmaterial": "Glasfiber",
+  "Toppfart": "40 knop",
+  "Typ": "Hyttbåt",
+  "Vikt": "520 kg"
+ },
+ "status": "active",
+ "url": "https://www.blocket.se/mobility/item/28629740",
+ "width_cm": 215,
+ "year": 1988
+}
