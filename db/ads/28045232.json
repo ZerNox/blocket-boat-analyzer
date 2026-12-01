@@ -61,6 +61,7 @@
  "motor_fuel": "Bensin",
  "motor_size": 90.0,
  "motor_type": "Utombordare",
+ "not_in_search_since": "2026-12-01",
  "organisation_name": null,
  "page": {
   "description_chars": 98,
@@ -78,6 +79,11 @@
    "price": 49000
   }
  ],
+ "sold": {
+  "date": "2026-12-01",
+  "days_seen": 23,
+  "last_price": 49000
+ },
  "specs": {
   "Bredd": "220 cm",
   "Båtens plats": "Sverige",
@@ -93,7 +99,7 @@
   "Sovplatser": "1",
   "Typ": "Hyttbåt"
  },
- "status": "active",
+ "status": "sold",
  "url": "https://www.blocket.se/mobility/item/28045232",
  "width_cm": 220,
  "year": 2000

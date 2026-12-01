@@ -105,6 +105,7 @@
  "motor_fuel": null,
  "motor_size": null,
  "motor_type": null,
+ "not_in_search_since": "2026-12-01",
  "organisation_name": null,
  "page": {
   "description_chars": 347,
@@ -135,7 +136,7 @@
   "Typ": "Kabinbåt",
   "Vikt": "615 kg"
  },
- "status": "active",
+ "status": "inactive",
  "url": "https://www.blocket.se/mobility/item/21013963",
  "width_cm": 0,
  "year": 1983
