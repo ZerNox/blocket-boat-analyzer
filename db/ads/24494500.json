@@ -66,6 +66,7 @@
  "motor_fuel": "Bensin",
  "motor_size": 100.0,
  "motor_type": "Utombordare",
+ "not_in_search_since": "2026-12-02",
  "organisation_name": null,
  "page": {
   "description_chars": 492,
@@ -94,7 +95,7 @@
   "Typ": "Hyttbåt",
   "Vikt": "910 kg"
  },
- "status": "active",
+ "status": "inactive",
  "url": "https://www.blocket.se/mobility/item/24494500",
  "width_cm": 240,
  "year": 2000

@@ -105,6 +105,7 @@
  "motor_fuel": "Bensin",
  "motor_size": 60.0,
  "motor_type": "Utombordare",
+ "not_in_search_since": "2026-12-02",
  "organisation_name": null,
  "page": {
   "description_chars": 790,
@@ -133,7 +134,7 @@
   "Toppfart": "25 knop",
   "Typ": "Hyttbåt"
  },
- "status": "active",
+ "status": "inactive",
  "url": "https://www.blocket.se/mobility/item/27079670",
  "width_cm": 0,
  "year": 2022
