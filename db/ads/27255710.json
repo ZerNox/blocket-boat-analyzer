@@ -40,7 +40,7 @@
  "heading": "ockelbo t17",
  "image": null,
  "image_urls": [],
- "last_seen": "2026-12-02T08:02:50+00:00",
+ "last_seen": "2026-12-03T08:02:52+00:00",
  "lat": 59.44,
  "length_ft": 17,
  "llm": {
@@ -85,7 +85,7 @@
  "organisation_name": null,
  "page": {
   "description_chars": 0,
-  "fetched_ts": 1795593998128,
+  "fetched_ts": 1796285184296,
   "text_sha": "48d2b96c712bfe08"
  },
  "price": 38000,

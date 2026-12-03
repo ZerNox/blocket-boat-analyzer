@@ -1,0 +1,125 @@
+{
+ "ad_id": 28715856,
+ "boat_class": "Styrpulpetbåt",
+ "changed_ts": 1796241820000,
+ "dealer_segment": "Privat",
+ "extraction": {
+  "boat_year": 1980,
+  "boat_year_source": "spec",
+  "engine_hours": 300,
+  "engine_hp": 40.0,
+  "engine_hp_source": "rule:text",
+  "engine_maker": "Yamaha",
+  "engine_stroke": 4,
+  "engine_type": "outboard",
+  "engine_type_evidence": null,
+  "engine_type_source": "rule:spec",
+  "engine_year": 2015,
+  "engine_year_est": null,
+  "engine_year_est_reason": null,
+  "engine_year_evidence": "Motorn är en Yamaha 40hk 4-takt från 2015 som går mycket bra.",
+  "engine_year_source": "rule:text",
+  "equipment": {
+   "ekolod": {
+    "evidence": "Solcell som laddar batteri till länspump och ekolod/plotter.",
+    "included": true
+   },
+   "hydraulstyrning": {
+    "evidence": "Trim/tilt finns och även hydraulisk styrning som gör den väldigt underhållsfri.",
+    "included": true
+   },
+   "plotter": {
+    "evidence": "Solcell som laddar batteri till länspump och ekolod/plotter.",
+    "included": true
+   },
+   "solpanel": {
+    "evidence": "Solcell som laddar batteri till länspump och ekolod/plotter.",
+    "included": true
+   },
+   "trailer": {
+    "evidence": "Båten står på en oregistrerad 30 km/h båttrailer i okej skick.",
+    "included": true,
+    "kmh": 30
+   }
+  },
+  "hull": "open",
+  "hull_certain": true,
+  "hull_evidence": "No roof, windows or door visible in any photo.",
+  "hull_source": "bild",
+  "llm_reasons": [],
+  "needs_llm": false,
+  "red_flags": [],
+  "rules_version": 8,
+  "swap_offered": false
+ },
+ "first_seen": "2026-12-03T08:02:52+00:00",
+ "found_by": [
+  "Örnvik 540"
+ ],
+ "heading": "Örnvik 540",
+ "image": "https://images.blocketcdn.se/dynamic/default/item/28715856/ed267cd0-130f-4cfe-8dc0-1636f574a02e",
+ "image_urls": [
+  "https://images.blocketcdn.se/dynamic/default/item/28715856/ed267cd0-130f-4cfe-8dc0-1636f574a02e",
+  "https://images.blocketcdn.se/dynamic/default/item/28715856/dbb547b8-8e12-4325-ba48-7e6046601ced",
+  "https://images.blocketcdn.se/dynamic/default/item/28715856/d3e12d69-9d23-4dc4-9970-35f311e5e6ce",
+  "https://images.blocketcdn.se/dynamic/default/item/28715856/7932d0d9-7a48-4cd7-bcf8-e519540886b0",
+  "https://images.blocketcdn.se/dynamic/default/item/28715856/cd144d36-4ab7-4758-82f8-b705c218df91"
+ ],
+ "last_seen": "2026-12-03T08:02:52+00:00",
+ "lat": 58.68,
+ "length_ft": 18,
+ "location": "Tanumshede",
+ "lon": 11.38,
+ "make": "Örnvik",
+ "max_speed": 20,
+ "motor_fuel": "Bensin",
+ "motor_size": 40.0,
+ "motor_type": "Utombordare",
+ "organisation_name": null,
+ "page": {
+  "description_chars": 1696,
+  "fetched_ts": 1796285193766,
+  "text_sha": "742b9299b3b37674"
+ },
+ "price": 69000,
+ "price_history": [
+  {
+   "date": "2026-12-03",
+   "price": 69000
+  }
+ ],
+ "specs": {
+  "Bredd": "205 cm",
+  "Båtens plats": "Sverige",
+  "Drivmedel": "Bensin",
+  "Färg": "Vit/Orange",
+  "Längd i fot": "18 fot",
+  "Modell": "540",
+  "Modellår": "1980",
+  "Motorstorlek": "40 hk",
+  "Motortillverkare": "Yamaha",
+  "Motortyp": "Utombordare",
+  "Märke": "Örnvik",
+  "Skrovmaterial": "Glasfiber",
+  "Toppfart": "20 knop",
+  "Typ": "Styrpulpetbåt",
+  "Vikt": "450 kg"
+ },
+ "status": "active",
+ "url": "https://www.blocket.se/mobility/item/28715856",
+ "vision": {
+  "at": "2026-12-03",
+  "images_sha": "76ee23044d6a708c",
+  "model": "Qwen3VL-8B-Instruct-Q4_K_M",
+  "result": {
+   "hull": "open",
+   "hull_evidence": "No roof, windows or door visible in any photo.",
+   "hull_photo": 1
+  },
+  "tasks": [
+   "hull"
+  ]
+ },
+ "width_cm": 205,
+ "year": 1980
+}

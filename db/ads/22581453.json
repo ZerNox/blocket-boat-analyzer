@@ -1,0 +1,126 @@
+{
+ "ad_id": 22581453,
+ "boat_class": "Daycruiser",
+ "changed_ts": 1796235519000,
+ "dealer_segment": "Privat",
+ "extraction": {
+  "boat_year": 2000,
+  "boat_year_source": "spec",
+  "engine_hours": null,
+  "engine_hp": null,
+  "engine_hp_source": null,
+  "engine_maker": "Volvo",
+  "engine_stroke": null,
+  "engine_type": "inboard",
+  "engine_type_evidence": null,
+  "engine_type_source": "rule:spec",
+  "engine_year": null,
+  "engine_year_est": 2000,
+  "engine_year_est_reason": "antar originalmotor",
+  "engine_year_evidence": null,
+  "engine_year_source": null,
+  "equipment": {
+   "kapell": {
+    "evidence": "I mycket bra skick, ca 6 m lång, 3 olika kapell, båt trailer amerikansk m m.",
+    "included": true
+   },
+   "trailer": {
+    "evidence": "I mycket bra skick, ca 6 m lång, 3 olika kapell, båt trailer amerikansk m m.",
+    "included": true
+   }
+  },
+  "hull": "cabin",
+  "hull_certain": true,
+  "hull_evidence": "Daycruiser Larson\nI mycket bra skick, ca 6 m lång, 3 olika kapell, båt trailer a",
+  "hull_source": "rule:text",
+  "llm_reasons": [
+   "no engine year found"
+  ],
+  "needs_llm": true,
+  "red_flags": [],
+  "rules_version": 8,
+  "swap_offered": false
+ },
+ "first_seen": "2026-12-03T08:02:52+00:00",
+ "found_by": [
+  "kategori"
+ ],
+ "heading": "Daycruiser Larson",
+ "image": "https://images.blocketcdn.se/dynamic/default/item/22581453/93b9e250-1e5d-4fce-b2c3-1b56dbf0f816",
+ "image_urls": [
+  "https://images.blocketcdn.se/dynamic/default/item/22581453/93b9e250-1e5d-4fce-b2c3-1b56dbf0f816",
+  "https://images.blocketcdn.se/dynamic/default/item/22581453/5d62cacf-3591-465c-891b-efad08d147a9",
+  "https://images.blocketcdn.se/dynamic/default/item/22581453/3d7cb7cf-522e-4105-bd8b-0f4012e4390e",
+  "https://images.blocketcdn.se/dynamic/default/item/22581453/60e6f6be-3a27-4d4b-bcd8-ce0463db31d8",
+  "https://images.blocketcdn.se/dynamic/default/item/22581453/0cf252f2-37a8-4403-a673-4957f9d612bd"
+ ],
+ "last_seen": "2026-12-03T08:02:52+00:00",
+ "lat": 67.15,
+ "length_ft": 20,
+ "llm": {
+  "at": "2026-12-03",
+  "model": "qwen7b-q4km",
+  "result": {
+   "boat_year": 2000,
+   "engine_hours": null,
+   "engine_hp": null,
+   "engine_maker": "Volvo",
+   "engine_type": "inboard",
+   "engine_year": null,
+   "engine_year_evidence": null,
+   "equipment": {
+    "ekolod": "not_mentioned",
+    "elmotor": "not_mentioned",
+    "hjalpmotor": "not_mentioned",
+    "hydraulstyrning": "not_mentioned",
+    "inverter": "not_mentioned",
+    "kapell": "included",
+    "landstrom": "not_mentioned",
+    "plotter": "not_mentioned",
+    "radar": "not_mentioned",
+    "solpanel": "not_mentioned",
+    "stereo": "not_mentioned",
+    "trailer": "included",
+    "varmare": "not_mentioned",
+    "vhf": "not_mentioned",
+    "vinsch": "not_mentioned",
+    "vinterkapell": "not_mentioned"
+   }
+  },
+  "text_sha": "13beea06a5557f59"
+ },
+ "location": "Gällivare",
+ "lon": 20.62,
+ "make": "Larson",
+ "max_speed": null,
+ "motor_fuel": null,
+ "motor_size": null,
+ "motor_type": "Inombordare",
+ "organisation_name": null,
+ "page": {
+  "description_chars": 121,
+  "fetched_ts": 1796285181693,
+  "text_sha": "13beea06a5557f59"
+ },
+ "price": 75500,
+ "price_history": [
+  {
+   "date": "2026-12-03",
+   "price": 75500
+  }
+ ],
+ "specs": {
+  "Båtens plats": "Sverige",
+  "Längd i fot": "20 fot",
+  "Modellår": "2000",
+  "Motor inkluderad": "Ja",
+  "Motortillverkare": "Volvo",
+  "Motortyp": "Inombordare",
+  "Märke": "Larson",
+  "Typ": "Daycruiser"
+ },
+ "status": "active",
+ "url": "https://www.blocket.se/mobility/item/22581453",
+ "width_cm": 0,
+ "year": 2000
+}

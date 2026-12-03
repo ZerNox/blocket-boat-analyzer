@@ -90,6 +90,7 @@
  "motor_fuel": null,
  "motor_size": null,
  "motor_type": "Utombordare",
+ "not_in_search_since": "2026-12-03",
  "organisation_name": null,
  "page": {
   "description_chars": 89,
@@ -114,7 +115,7 @@
   "Skrovmaterial": "Plast",
   "Typ": "Kabinbåt"
  },
- "status": "active",
+ "status": "inactive",
  "url": "https://www.blocket.se/mobility/item/26522332",
  "vision": {
   "at": "2026-10-04",
