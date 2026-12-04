@@ -1,7 +1,7 @@
 {
  "ad_id": 25726800,
  "boat_class": "Daycruiser",
- "changed_ts": 1786792938000,
+ "changed_ts": 1796317688000,
  "dealer_segment": "Privat",
  "extraction": {
   "boat_year": 1978,
@@ -42,11 +42,11 @@
   "https://images.blocketcdn.se/dynamic/default/item/25726800/0fafd266-83ea-49ff-8a4f-d1637e49dcb1",
   "https://images.blocketcdn.se/dynamic/default/item/25726800/7bf2b50e-5893-4be2-90e2-cca4d89d9d5e"
  ],
- "last_seen": "2026-10-14T04:05:30+00:00",
+ "last_seen": "2026-12-04T08:02:50+00:00",
  "lat": 61.53,
  "length_ft": 21,
  "llm": {
-  "at": "2026-09-27",
+  "at": "2026-12-04",
   "model": "qwen7b-q4km",
   "result": {
    "boat_year": 1978,
@@ -61,16 +61,21 @@
     "elmotor": "not_mentioned",
     "hjalpmotor": "not_mentioned",
     "hydraulstyrning": "not_mentioned",
+    "inverter": "not_mentioned",
     "kapell": "not_mentioned",
     "landstrom": "not_mentioned",
     "plotter": "not_mentioned",
+    "radar": "not_mentioned",
+    "solpanel": "not_mentioned",
     "stereo": "not_mentioned",
     "trailer": "included",
+    "varmare": "not_mentioned",
     "vhf": "not_mentioned",
+    "vinsch": "not_mentioned",
     "vinterkapell": "not_mentioned"
    }
   },
-  "text_sha": "68f046e89eb24e99"
+  "text_sha": "b5da5e603d93d228"
  },
  "location": "Enånger",
  "lon": 17.15,
@@ -80,16 +85,21 @@
  "motor_size": null,
  "motor_type": "Inombordare",
  "not_in_search_since": "2026-10-15",
+ "organisation_name": null,
  "page": {
-  "description_chars": 532,
-  "fetched_ts": 1791779182222,
-  "text_sha": "68f046e89eb24e99"
+  "description_chars": 543,
+  "fetched_ts": 1796371585621,
+  "text_sha": "b5da5e603d93d228"
  },
- "price": 30000,
+ "price": 25000,
  "price_history": [
   {
    "date": "2026-09-27",
    "price": 30000
+  },
+  {
+   "date": "2026-12-04",
+   "price": 25000
   }
  ],
  "specs": {
@@ -109,7 +119,7 @@
   "Typ": "Daycruiser",
   "Vikt": "1 500 kg"
  },
- "status": "inactive",
+ "status": "active",
  "url": "https://www.blocket.se/mobility/item/25726800",
  "width_cm": 220,
  "year": 1978

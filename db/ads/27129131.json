@@ -63,6 +63,7 @@
  "motor_fuel": "Bensin",
  "motor_size": 50.0,
  "motor_type": "Utombordare",
+ "not_in_search_since": "2026-12-04",
  "organisation_name": null,
  "page": {
   "description_chars": 123,
@@ -93,7 +94,7 @@
   "Skrovmaterial": "Glasfiber",
   "Typ": "Kabinbåt"
  },
- "status": "active",
+ "status": "inactive",
  "url": "https://www.blocket.se/mobility/item/27129131",
  "width_cm": 212,
  "year": 1987

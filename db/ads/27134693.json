@@ -68,6 +68,7 @@
  "motor_fuel": "Bensin",
  "motor_size": 60.0,
  "motor_type": "Utombordare",
+ "not_in_search_since": "2026-12-04",
  "organisation_name": null,
  "page": {
   "description_chars": 776,
@@ -95,7 +96,7 @@
   "Toppfart": "20 knop",
   "Typ": "Daycruiser"
  },
- "status": "active",
+ "status": "inactive",
  "url": "https://www.blocket.se/mobility/item/27134693",
  "width_cm": 0,
  "year": 1990

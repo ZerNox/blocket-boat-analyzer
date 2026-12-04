@@ -103,6 +103,7 @@
  "motor_fuel": "Bensin",
  "motor_size": 45.0,
  "motor_type": "Utombordare",
+ "not_in_search_since": "2026-12-04",
  "organisation_name": null,
  "page": {
   "description_chars": 277,
@@ -130,7 +131,7 @@
   "Toppfart": "24 knop",
   "Typ": "Kabinbåt"
  },
- "status": "active",
+ "status": "inactive",
  "url": "https://www.blocket.se/mobility/item/27392755",
  "width_cm": 0,
  "year": 1998

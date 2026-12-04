@@ -97,6 +97,7 @@
  "motor_fuel": "Bensin",
  "motor_size": 75.0,
  "motor_type": "Utombordare",
+ "not_in_search_since": "2026-12-04",
  "organisation_name": null,
  "page": {
   "description_chars": 754,
@@ -130,7 +131,7 @@
   "Typ": "Daycruiser",
   "Vikt": "600 kg"
  },
- "status": "active",
+ "status": "inactive",
  "url": "https://www.blocket.se/mobility/item/23524963",
  "width_cm": 215,
  "year": 1994

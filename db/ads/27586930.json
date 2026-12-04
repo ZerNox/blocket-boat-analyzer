@@ -21,15 +21,15 @@
   "engine_year_source": null,
   "equipment": {
    "ekolod": {
-    "evidence": "två stycken ekolod ekolod med ramfästen:",
+    "evidence": "båtmotorerna som hänger med båten är en60 hk äldre Mercuryoch en 5 hk Parsunmed båten följer2x canon eldjupriggar med s…",
     "included": true
    },
    "elmotor": {
-    "evidence": "elmotor motorguide x15-80fw 60 24v gps med snabbfäste samt kontrollers",
+    "evidence": "båtmotorerna som hänger med båten är en60 hk äldre Mercuryoch en 5 hk Parsunmed båten följer2x canon eldjupriggar med s…",
     "included": true
    },
    "plotter": {
-    "evidence": "elmotor motorguide x15-80fw 60 24v gps med snabbfäste samt kontrollers",
+    "evidence": "båtmotorerna som hänger med båten är en60 hk äldre Mercuryoch en 5 hk Parsunmed båten följer2x canon eldjupriggar med s…",
     "included": true
    },
    "trailer": {
@@ -39,9 +39,9 @@
    }
   },
   "hull": "open",
-  "hull_certain": true,
-  "hull_evidence": "No enclosed space, only open cockpit and console visible.",
-  "hull_source": "bild",
+  "hull_certain": false,
+  "hull_evidence": null,
+  "hull_source": "rule:guess",
   "llm_reasons": [
    "no engine year found"
   ],
@@ -70,11 +70,11 @@
   "https://images.blocketcdn.se/dynamic/default/item/27586930/67a38b6a-5c46-4535-b449-d651ad969740",
   "https://images.blocketcdn.se/dynamic/default/item/27586930/bdfb7a30-2d92-4b42-8698-0d5b8201cece"
  ],
- "last_seen": "2026-12-03T08:02:52+00:00",
+ "last_seen": "2026-12-04T08:02:50+00:00",
  "lat": 58.22,
  "length_ft": 17,
  "llm": {
-  "at": "2026-10-28",
+  "at": "2026-12-04",
   "model": "qwen7b-q4km",
   "result": {
    "boat_year": 1990,
@@ -83,8 +83,7 @@
    "engine_maker": "mercury",
    "engine_type": "outboard",
    "engine_year": null,
-   "engine_year_evidence": "och en 60 hk äldre Mercury",
-   "engine_year_rejected": 1990,
+   "engine_year_evidence": "Motortyp: Utombordare",
    "equipment": {
     "ekolod": "included",
     "elmotor": "included",
@@ -97,14 +96,14 @@
     "radar": "not_mentioned",
     "solpanel": "not_mentioned",
     "stereo": "not_mentioned",
-    "trailer": "included",
+    "trailer": "excluded",
     "varmare": "not_mentioned",
     "vhf": "not_mentioned",
     "vinsch": "not_mentioned",
     "vinterkapell": "not_mentioned"
    }
   },
-  "text_sha": "f1b8ba54bbf2cf4b"
+  "text_sha": "9ab6bb2005ad723e"
  },
  "location": "Åtvidaberg",
  "lon": 16.03,
@@ -115,9 +114,9 @@
  "motor_type": "Utombordare",
  "organisation_name": null,
  "page": {
-  "description_chars": 1031,
-  "fetched_ts": 1795680404248,
-  "text_sha": "f1b8ba54bbf2cf4b"
+  "description_chars": 1019,
+  "fetched_ts": 1796371596434,
+  "text_sha": "9ab6bb2005ad723e"
  },
  "price": 72000,
  "price_history": [

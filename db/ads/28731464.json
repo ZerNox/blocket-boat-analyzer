@@ -1,0 +1,88 @@
+{
+ "ad_id": 28731464,
+ "boat_class": "Hyttbåt",
+ "changed_ts": 1796309319000,
+ "dealer_segment": "Privat",
+ "extraction": {
+  "boat_year": 1995,
+  "boat_year_source": "spec",
+  "engine_hours": null,
+  "engine_hp": null,
+  "engine_hp_source": null,
+  "engine_maker": "Volvo penta 2003 Turbo",
+  "engine_stroke": null,
+  "engine_type": "inboard",
+  "engine_type_evidence": null,
+  "engine_type_source": "rule:spec",
+  "engine_year": 2003,
+  "engine_year_est": null,
+  "engine_year_est_reason": null,
+  "engine_year_evidence": "Motortillverkare: Volvo penta 2003 Turbo",
+  "engine_year_source": "rule:spec",
+  "equipment": {},
+  "hull": "cabin",
+  "hull_certain": true,
+  "hull_evidence": "Båttyp: Hyttbåt",
+  "hull_source": "rule:spec",
+  "llm_reasons": [],
+  "needs_llm": false,
+  "red_flags": [],
+  "rules_version": 8,
+  "swap_offered": false
+ },
+ "first_seen": "2026-12-04T08:02:50+00:00",
+ "found_by": [
+  "kategori"
+ ],
+ "heading": "Bella 7000AC",
+ "image": "https://images.blocketcdn.se/dynamic/default/item/28731464/e149eba8-1701-4d75-b9fa-c238b6ff9f97",
+ "image_urls": [
+  "https://images.blocketcdn.se/dynamic/default/item/28731464/e149eba8-1701-4d75-b9fa-c238b6ff9f97",
+  "https://images.blocketcdn.se/dynamic/default/item/28731464/2556bd14-6779-4770-94f4-349d80019be7"
+ ],
+ "last_seen": "2026-12-04T08:02:50+00:00",
+ "lat": 58.84,
+ "length_ft": 21,
+ "location": "Trosa",
+ "lon": 17.6,
+ "make": "Bella",
+ "max_speed": null,
+ "motor_fuel": "Diesel",
+ "motor_size": 43.0,
+ "motor_type": "Inombordare",
+ "organisation_name": null,
+ "page": {
+  "description_chars": 15,
+  "fetched_ts": 1796371601938,
+  "text_sha": "9a41498e2b6d5523"
+ },
+ "price": 145000,
+ "price_history": [
+  {
+   "date": "2026-12-04",
+   "price": 145000
+  }
+ ],
+ "specs": {
+  "Bredd": "2500 cm",
+  "Båtens plats": "Sverige",
+  "Djupgående": "70 cm",
+  "Drivmedel": "Diesel",
+  "Färg": "Vit",
+  "Längd i fot": "21 fot",
+  "Modell": "7000AC",
+  "Modellår": "1995",
+  "Motorstorlek": "43 hk",
+  "Motortillverkare": "Volvo penta 2003 Turbo",
+  "Motortyp": "Inombordare",
+  "Märke": "Bella",
+  "Skrovmaterial": "Glasfiber",
+  "Sovplatser": "2",
+  "Typ": "Hyttbåt",
+  "Vikt": "1 500 kg"
+ },
+ "status": "active",
+ "url": "https://www.blocket.se/mobility/item/28731464",
+ "width_cm": 2500,
+ "year": 1995
+}
