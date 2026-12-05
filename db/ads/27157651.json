@@ -98,6 +98,7 @@
  "motor_fuel": "Diesel",
  "motor_size": 90.0,
  "motor_type": "Inombordare",
+ "not_in_search_since": "2026-12-05",
  "organisation_name": null,
  "page": {
   "description_chars": 215,
@@ -129,7 +130,7 @@
   "Toppfart": "15 knop",
   "Typ": "Kabinbåt"
  },
- "status": "active",
+ "status": "inactive",
  "url": "https://www.blocket.se/mobility/item/27157651",
  "width_cm": 0,
  "year": 1989

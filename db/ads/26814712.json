@@ -96,6 +96,7 @@
  "motor_fuel": "Bensin",
  "motor_size": null,
  "motor_type": "Inombordare",
+ "not_in_search_since": "2026-12-05",
  "organisation_name": null,
  "page": {
   "description_chars": 530,
@@ -128,7 +129,7 @@
   "Typ": "Daycruiser",
   "Vikt": "1 400 kg"
  },
- "status": "active",
+ "status": "inactive",
  "url": "https://www.blocket.se/mobility/item/26814712",
  "width_cm": 245,
  "year": 1978

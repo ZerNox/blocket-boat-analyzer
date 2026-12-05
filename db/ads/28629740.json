@@ -61,7 +61,7 @@
   "https://images.blocketcdn.se/dynamic/default/item/28629740/b443f6f4-57e4-4c50-9c8e-35f9749aff3a",
   "https://images.blocketcdn.se/dynamic/default/item/28629740/89057fef-dfa1-4654-86b7-9139d03c6afc"
  ],
- "last_seen": "2026-12-04T08:02:50+00:00",
+ "last_seen": "2026-12-05T08:02:47+00:00",
  "lat": 59.61,
  "length_ft": 18,
  "location": "Lindesberg",
@@ -77,11 +77,15 @@
   "fetched_ts": 1796025984013,
   "text_sha": "2c925aeb113dc56d"
  },
- "price": 89900,
+ "price": 85900,
  "price_history": [
   {
    "date": "2026-11-30",
    "price": 89900
+  },
+  {
+   "date": "2026-12-05",
+   "price": 85900
   }
  ],
  "specs": {

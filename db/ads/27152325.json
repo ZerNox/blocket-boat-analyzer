@@ -89,6 +89,7 @@
  "motor_fuel": "Diesel",
  "motor_size": 80.0,
  "motor_type": "Inombordare",
+ "not_in_search_since": "2026-12-05",
  "organisation_name": null,
  "page": {
   "description_chars": 273,
@@ -122,7 +123,7 @@
   "Typ": "Hyttbåt",
   "Vikt": "1 250 kg"
  },
- "status": "active",
+ "status": "inactive",
  "url": "https://www.blocket.se/mobility/item/27152325",
  "width_cm": 248,
  "year": 1998
