@@ -1,0 +1,150 @@
+{
+ "ad_id": 28810310,
+ "boat_class": "Styrpulpetbåt",
+ "changed_ts": 1796578129000,
+ "dealer_segment": "Privat",
+ "extraction": {
+  "boat_year": 1995,
+  "boat_year_source": "spec",
+  "engine_hours": null,
+  "engine_hp": 90,
+  "engine_hp_source": "llm",
+  "engine_maker": "Mariner",
+  "engine_stroke": null,
+  "engine_type": "outboard",
+  "engine_type_evidence": null,
+  "engine_type_source": "rule:spec",
+  "engine_year": null,
+  "engine_year_est": 1995,
+  "engine_year_est_reason": "antar originalmotor",
+  "engine_year_evidence": null,
+  "engine_year_source": null,
+  "equipment": {
+   "ekolod": {
+    "evidence": "Lowrance plotter med hela västkusten, går att ansluta ekolod om man vill.",
+    "included": true
+   },
+   "plotter": {
+    "evidence": "Lowrance plotter med hela västkusten, går att ansluta ekolod om man vill.",
+    "included": true
+   },
+   "trailer": {
+    "evidence": "30-släpet",
+    "included": true,
+    "kmh": 30
+   }
+  },
+  "hull": "open",
+  "hull_certain": true,
+  "hull_evidence": "Boat has open cockpit, no enclosed cabin or roof visible.",
+  "hull_source": "bild",
+  "llm_reasons": [
+   "no engine year found"
+  ],
+  "needs_llm": true,
+  "red_flags": [],
+  "rules_version": 8,
+  "swap_offered": false
+ },
+ "first_seen": "2026-12-07T08:02:44+00:00",
+ "found_by": [
+  "Ryds 530"
+ ],
+ "heading": "Ryds 530 GT",
+ "image": "https://images.blocketcdn.se/dynamic/default/item/28810310/16b5bfa1-8800-46f3-81c3-f237e814ac68",
+ "image_urls": [
+  "https://images.blocketcdn.se/dynamic/default/item/28810310/16b5bfa1-8800-46f3-81c3-f237e814ac68",
+  "https://images.blocketcdn.se/dynamic/default/item/28810310/28d911ed-db6e-45d0-a301-f1ca5b66d1d5",
+  "https://images.blocketcdn.se/dynamic/default/item/28810310/738080ed-faad-4166-bda2-e8ef9b6f110d",
+  "https://images.blocketcdn.se/dynamic/default/item/28810310/cf0a0165-b54e-4a05-ab1b-a0c47822652b",
+  "https://images.blocketcdn.se/dynamic/default/item/28810310/47ac3c30-ff28-4647-a44a-4d645cada598",
+  "https://images.blocketcdn.se/dynamic/default/item/28810310/1616f99a-0cc5-4e1d-966f-d10c0cc094c1",
+  "https://images.blocketcdn.se/dynamic/default/item/28810310/ae60f410-a781-47f9-a381-d5171c111b23"
+ ],
+ "last_seen": "2026-12-07T08:02:44+00:00",
+ "lat": 57.71,
+ "length_ft": 17,
+ "llm": {
+  "at": "2026-12-07",
+  "model": "qwen7b-q4km",
+  "result": {
+   "boat_year": 1995,
+   "engine_hours": null,
+   "engine_hp": 90,
+   "engine_maker": "Mariner",
+   "engine_type": "outboard",
+   "engine_year": null,
+   "engine_year_evidence": null,
+   "equipment": {
+    "ekolod": "excluded",
+    "elmotor": "not_mentioned",
+    "hjalpmotor": "not_mentioned",
+    "hydraulstyrning": "not_mentioned",
+    "inverter": "not_mentioned",
+    "kapell": "not_mentioned",
+    "landstrom": "not_mentioned",
+    "plotter": "included",
+    "radar": "not_mentioned",
+    "solpanel": "not_mentioned",
+    "stereo": "not_mentioned",
+    "trailer": "not_mentioned",
+    "varmare": "not_mentioned",
+    "vhf": "not_mentioned",
+    "vinsch": "not_mentioned",
+    "vinterkapell": "not_mentioned"
+   }
+  },
+  "text_sha": "41d756fe35e8d403"
+ },
+ "location": "Göteborg",
+ "lon": 12.04,
+ "make": "Ryds",
+ "max_speed": 30,
+ "motor_fuel": "Bensin",
+ "motor_size": 90.0,
+ "motor_type": "Utombordare",
+ "organisation_name": null,
+ "page": {
+  "description_chars": 136,
+  "fetched_ts": 1796630763990,
+  "text_sha": "41d756fe35e8d403"
+ },
+ "price": 64000,
+ "price_history": [
+  {
+   "date": "2026-12-07",
+   "price": 64000
+  }
+ ],
+ "specs": {
+  "Bredd": "220 cm",
+  "Båtens plats": "Sverige",
+  "Drivmedel": "Bensin",
+  "Längd i fot": "17 fot",
+  "Modell": "530 GT",
+  "Modellår": "1995",
+  "Motorstorlek": "90 hk",
+  "Motortillverkare": "Mariner",
+  "Motortyp": "Utombordare",
+  "Märke": "Ryds",
+  "Toppfart": "30 knop",
+  "Typ": "Styrpulpetbåt"
+ },
+ "status": "active",
+ "url": "https://www.blocket.se/mobility/item/28810310",
+ "vision": {
+  "at": "2026-12-07",
+  "images_sha": "de5d5d4200921f26",
+  "model": "Qwen3VL-8B-Instruct-Q4_K_M",
+  "result": {
+   "hull": "open",
+   "hull_evidence": "Boat has open cockpit, no enclosed cabin or roof visible.",
+   "hull_photo": 6
+  },
+  "tasks": [
+   "hull"
+  ]
+ },
+ "width_cm": 220,
+ "year": 1995
+}
