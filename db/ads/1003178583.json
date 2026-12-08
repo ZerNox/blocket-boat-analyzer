@@ -1,0 +1,153 @@
+{
+ "ad_id": 1003178583,
+ "auction": {
+  "bid": 100,
+  "close": "2026-12-14T11:45:00+01:00",
+  "ended": false,
+  "fee": 1520,
+  "margin_scheme": false,
+  "next_bid": 200,
+  "reserve_reached": false,
+  "start": "2026-12-07T09:00:00+01:00",
+  "vat": 25
+ },
+ "boat_class": null,
+ "dealer_segment": "Auktion",
+ "extraction": {
+  "boat_year": 1989,
+  "boat_year_source": "spec",
+  "engine_hours": null,
+  "engine_hp": 110.0,
+  "engine_hp_source": "rule:text",
+  "engine_maker": null,
+  "engine_stroke": 2,
+  "engine_type": "outboard",
+  "engine_type_evidence": ": Tillverkad före 1998 Motor: Evinrude VRO Motortyp: 2-taktsmotor Motoreffekt (kW / hk): 110 hk Drivmedel: Bensin Mått o",
+  "engine_type_source": "rule:model",
+  "engine_year": null,
+  "engine_year_est": 1989,
+  "engine_year_est_reason": "antar originalmotor",
+  "engine_year_evidence": null,
+  "engine_year_source": null,
+  "equipment": {
+   "trailer": {
+    "evidence": "Båtvagn",
+    "included": true,
+    "year": 1989
+   }
+  },
+  "hull": "open",
+  "hull_certain": true,
+  "hull_evidence": "Yellow boat has clear windshield and canopy, no enclosed cabin or hatch visible.",
+  "hull_source": "bild",
+  "llm_reasons": [
+   "no engine year found"
+  ],
+  "needs_llm": true,
+  "red_flags": [],
+  "rules_version": 8,
+  "swap_offered": false
+ },
+ "first_seen": "2026-12-08",
+ "found_by": [
+  "klaravik",
+  "uttern 520"
+ ],
+ "heading": "Motorbåt Uttern 520 med vagn",
+ "image": "https://media.se.klaravik.com/public/productimages/eb/2d/3178583/extrabilder76739426_large.jpg?v=1796298220",
+ "image_urls": [
+  "https://media.se.klaravik.com/public/productimages/eb/2d/3178583/extrabilder76739426_large.jpg?v=1796298220"
+ ],
+ "last_seen": "2026-12-08",
+ "lat": 56.67,
+ "length_ft": 17.1,
+ "llm": {
+  "at": "2026-12-08",
+  "model": "qwen7b-q4km",
+  "result": {
+   "boat_year": null,
+   "engine_hours": null,
+   "engine_hp": 110,
+   "engine_maker": "Evinrude",
+   "engine_type": "outboard",
+   "engine_year": null,
+   "engine_year_evidence": "År: 1989",
+   "engine_year_rejected": 1989,
+   "equipment": {
+    "ekolod": "not_mentioned",
+    "elmotor": "not_mentioned",
+    "hjalpmotor": "not_mentioned",
+    "hydraulstyrning": "not_mentioned",
+    "inverter": "not_mentioned",
+    "kapell": "not_mentioned",
+    "landstrom": "not_mentioned",
+    "plotter": "not_mentioned",
+    "radar": "not_mentioned",
+    "solpanel": "not_mentioned",
+    "stereo": "not_mentioned",
+    "trailer": "included",
+    "varmare": "not_mentioned",
+    "vhf": "not_mentioned",
+    "vinsch": "not_mentioned",
+    "vinterkapell": "not_mentioned"
+   }
+  },
+  "text_sha": "ddf7a00d14360034"
+ },
+ "location": "Halmstad",
+ "lon": 12.86,
+ "make": "Uttern",
+ "motor_size": 110.0,
+ "motor_type": null,
+ "page": {
+  "description_chars": 472,
+  "fetched_ts": 1796717185204,
+  "text_sha": "ddf7a00d14360034"
+ },
+ "price": 2025,
+ "price_history": [
+  {
+   "bid": 100,
+   "date": "2026-12-08",
+   "price": 2025
+  }
+ ],
+ "source": "klaravik",
+ "specs": {
+  "Antal nycklar": "1",
+  "Bredd (m)": "2,2 m",
+  "Båttyp": "Motorbåt",
+  "Drivmedel": "Bensin",
+  "Lasthjälpsinformation Lasthjälp": "Lasthjälp i överenskommelse med säljaren",
+  "Modell": "520",
+  "Motor": "Evinrude",
+  "Motoreffekt (kW / hk)": "110 hk",
+  "Märke": "Uttern",
+  "Mätarställning": "Okänt",
+  "Mått och vikt Längd (m)": "5,2 m",
+  "Okänt Skrovnummer": "Tillverkad före 1998",
+  "Typskylt": "Saknas CE-märkt:",
+  "Utrustad med": "- Båtvagn",
+  "Uttern 520 med vagn Märke": "Uttern",
+  "VRO Motortyp": "2-taktsmotor",
+  "År": "1989",
+  "År enligt": "Säljare",
+  "Årsmodell": "Information saknas"
+ },
+ "status": "active",
+ "url": "https://www.klaravik.se/auktion/produkt/3178583-motorbat-uttern-520/",
+ "vision": {
+  "at": "2026-12-08",
+  "images_sha": "2b49eaef2cd54267",
+  "model": "Qwen3VL-8B-Instruct-Q4_K_M",
+  "result": {
+   "hull": "open",
+   "hull_evidence": "Yellow boat has clear windshield and canopy, no enclosed cabin or hatch visible.",
+   "hull_photo": 0
+  },
+  "tasks": [
+   "hull"
+  ]
+ },
+ "year": 1989
+}
