@@ -1,0 +1,109 @@
+{
+ "ad_id": 28851291,
+ "boat_class": "Fiskebåt/Arbetsbåt",
+ "changed_ts": 1796732917000,
+ "dealer_segment": "Privat",
+ "extraction": {
+  "boat_year": 2002,
+  "boat_year_source": "spec",
+  "engine_hours": null,
+  "engine_hp": 90.0,
+  "engine_hp_source": "rule:text",
+  "engine_maker": "Tohatsu",
+  "engine_stroke": 2,
+  "engine_type": "outboard",
+  "engine_type_evidence": null,
+  "engine_type_source": "rule:spec",
+  "engine_year": 2003,
+  "engine_year_est": null,
+  "engine_year_est_reason": null,
+  "engine_year_evidence": "Båt från -02, motor från -03.",
+  "engine_year_source": "rule:text",
+  "equipment": {
+   "ekolod": {
+    "evidence": "Äldre Fishfinder 160 blue",
+    "included": true
+   },
+   "plotter": {
+    "evidence": "Plotter Garmin 521",
+    "included": true
+   },
+   "solpanel": {
+    "evidence": "Solpanel 50 w",
+    "included": true
+   },
+   "trailer": {
+    "evidence": "Båten står på en trailer BT 1500 som EJ ingår i köpet men kan eventuellt säljas separat.",
+    "included": false
+   },
+   "varmare": {
+    "evidence": "Värmare Airtronic D2",
+    "included": true
+   }
+  },
+  "hull": "cabin",
+  "hull_certain": true,
+  "hull_evidence": "ed lite vilja går det att övernatta även om ruffen är synnerligen spartansk. \nMer info och bilder skickas",
+  "hull_source": "rule:text",
+  "llm_reasons": [],
+  "needs_llm": false,
+  "red_flags": [],
+  "rules_version": 8,
+  "swap_offered": false
+ },
+ "first_seen": "2026-12-09T08:02:44+00:00",
+ "found_by": [
+  "Grisslan 640"
+ ],
+ "heading": "Grisslan 640 C med Tohatsu 90 hk",
+ "image": "https://images.blocketcdn.se/dynamic/default/item/28851291/558be04b-a4d9-4a88-b488-575e58a691e4",
+ "image_urls": [
+  "https://images.blocketcdn.se/dynamic/default/item/28851291/558be04b-a4d9-4a88-b488-575e58a691e4",
+  "https://images.blocketcdn.se/dynamic/default/item/28851291/8c7661fc-a19b-49d9-8adb-0be28f98af62",
+  "https://images.blocketcdn.se/dynamic/default/item/28851291/011245e0-30b0-447b-83bb-35888a9a5fa0",
+  "https://images.blocketcdn.se/dynamic/default/item/28851291/eb6ab936-bc29-4991-9af3-6d3ed45c4e32"
+ ],
+ "last_seen": "2026-12-09T08:02:44+00:00",
+ "lat": 59.6,
+ "length_ft": 20,
+ "location": "Grillby",
+ "lon": 17.3,
+ "make": "Grisslan",
+ "max_speed": null,
+ "motor_fuel": "Bensin",
+ "motor_size": 90.0,
+ "motor_type": "Utombordare",
+ "organisation_name": null,
+ "page": {
+  "description_chars": 1127,
+  "fetched_ts": 1796803570454,
+  "text_sha": "9506d38616990719"
+ },
+ "price": 99000,
+ "price_history": [
+  {
+   "date": "2026-12-09",
+   "price": 99000
+  }
+ ],
+ "specs": {
+  "Båtens plats": "Sverige",
+  "Drivmedel": "Bensin",
+  "Färg": "Vit",
+  "Längd i fot": "20 fot",
+  "Modell": "640 C",
+  "Modellår": "2002",
+  "Motor inkluderad": "Ja",
+  "Motorstorlek": "90 hk",
+  "Motortillverkare": "Tohatsu",
+  "Motortyp": "Utombordare",
+  "Märke": "Grisslan",
+  "Skrovmaterial": "Glasfiber",
+  "Sovplatser": "2",
+  "Typ": "Fiskebåt/Arbetsbåt"
+ },
+ "status": "active",
+ "url": "https://www.blocket.se/mobility/item/28851291",
+ "width_cm": 0,
+ "year": 2002
+}
