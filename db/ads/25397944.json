@@ -1,7 +1,7 @@
 {
  "ad_id": 25397944,
  "boat_class": "Kabinbåt",
- "changed_ts": 1785936621000,
+ "changed_ts": 1796823773000,
  "dealer_segment": "Privat",
  "extraction": {
   "boat_year": 1974,
@@ -45,7 +45,7 @@
  "found_by": [
   "kategori"
  ],
- "heading": "Sjörövarbåt 19 fot 5,85 M",
+ "heading": "Cabinbåt 19 fot 5,85 M",
  "image": "https://images.blocketcdn.se/dynamic/default/item/25397944/d4c605c5-dcf0-4552-96fc-e3c3ddaf5aed",
  "image_urls": [
   "https://images.blocketcdn.se/dynamic/default/item/25397944/d4c605c5-dcf0-4552-96fc-e3c3ddaf5aed",
@@ -70,11 +70,11 @@
   "https://images.blocketcdn.se/dynamic/default/item/25397944/36423e06-9ff0-40b4-a8e0-a9c3296fe5ca",
   "https://images.blocketcdn.se/dynamic/default/item/25397944/d6f317cf-e00c-4824-9935-f603d9124a07"
  ],
- "last_seen": "2026-10-03T04:06:14+00:00",
+ "last_seen": "2026-12-10T08:02:43+00:00",
  "lat": 56.09,
  "length_ft": 19,
  "llm": {
-  "at": "2026-09-27",
+  "at": "2026-12-10",
   "model": "qwen7b-q4km",
   "result": {
    "boat_year": 1974,
@@ -84,22 +84,26 @@
    "engine_type": "outboard",
    "engine_year": null,
    "engine_year_evidence": "Mariner (Mercury) 2t med 60 friska hästar, nyservad och helt ny impeller samt få gångtimmar.",
-   "engine_year_rejected": 2023,
    "equipment": {
     "ekolod": "not_mentioned",
     "elmotor": "not_mentioned",
     "hjalpmotor": "not_mentioned",
     "hydraulstyrning": "included",
+    "inverter": "not_mentioned",
     "kapell": "not_mentioned",
     "landstrom": "not_mentioned",
     "plotter": "not_mentioned",
+    "radar": "not_mentioned",
+    "solpanel": "not_mentioned",
     "stereo": "not_mentioned",
     "trailer": "included",
+    "varmare": "not_mentioned",
     "vhf": "not_mentioned",
+    "vinsch": "not_mentioned",
     "vinterkapell": "not_mentioned"
    }
   },
-  "text_sha": "f243af5e34bdbeb1"
+  "text_sha": "601b35936d72a207"
  },
  "location": "Fjälkinge",
  "lon": 14.37,
@@ -109,10 +113,11 @@
  "motor_size": 60.0,
  "motor_type": "Utombordare",
  "not_in_search_since": "2026-10-04",
+ "organisation_name": null,
  "page": {
-  "description_chars": 553,
-  "fetched_ts": 1790522982694,
-  "text_sha": "f243af5e34bdbeb1"
+  "description_chars": 510,
+  "fetched_ts": 1796889963542,
+  "text_sha": "601b35936d72a207"
  },
  "price": 36500,
  "price_history": [
@@ -135,14 +140,14 @@
   "Motortillverkare": "Mariner/Mercury",
   "Motortyp": "Utombordare",
   "Märke": "Mariner",
-  "Sittplatser": "4",
+  "Sittplatser": "5",
   "Skrovmaterial": "Plast",
   "Sovplatser": "3",
   "Toppfart": "30 knop",
   "Typ": "Kabinbåt",
   "Vikt": "495 kg"
  },
- "status": "inactive",
+ "status": "active",
  "url": "https://www.blocket.se/mobility/item/25397944",
  "width_cm": 210,
  "year": 1974

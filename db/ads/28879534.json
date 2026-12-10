@@ -1,0 +1,128 @@
+{
+ "ad_id": 28879534,
+ "boat_class": "Daycruiser",
+ "changed_ts": 1796837535000,
+ "dealer_segment": "Privat",
+ "extraction": {
+  "boat_year": 1990,
+  "boat_year_source": "spec",
+  "engine_hours": null,
+  "engine_hp": 75.0,
+  "engine_hp_source": "rule:text",
+  "engine_maker": "Mariner",
+  "engine_stroke": null,
+  "engine_type": "outboard",
+  "engine_type_evidence": null,
+  "engine_type_source": "rule:spec",
+  "engine_year": 1984,
+  "engine_year_est": null,
+  "engine_year_est_reason": null,
+  "engine_year_evidence": "Motorn uppgavs vara från 1984 när jag köpte båten.",
+  "engine_year_source": "rule:text?",
+  "equipment": {
+   "trailer": {
+    "evidence": "Ryds 530 DC med Mariner 75 hk och 30-kärra",
+    "included": true,
+    "kmh": 30
+   }
+  },
+  "hull": "cabin",
+  "hull_certain": true,
+  "hull_evidence": "Ryds 530 DC med Mariner 75 hk och 30-kärra",
+  "hull_source": "rule:model",
+  "llm_reasons": [
+   "engine 1984 older than boat 1990"
+  ],
+  "needs_llm": true,
+  "red_flags": [],
+  "rules_version": 8,
+  "swap_offered": false
+ },
+ "first_seen": "2026-12-10T08:02:43+00:00",
+ "found_by": [
+  "kategori",
+  "Ryds 530"
+ ],
+ "heading": "Ryds 530 DC med Mariner 75 hk och 30-kärra",
+ "image": "https://images.blocketcdn.se/dynamic/default/item/28879534/a8cc437d-1ba3-4739-8e04-bd1b968bf64c",
+ "image_urls": [
+  "https://images.blocketcdn.se/dynamic/default/item/28879534/a8cc437d-1ba3-4739-8e04-bd1b968bf64c",
+  "https://images.blocketcdn.se/dynamic/default/item/28879534/f213b5e0-a50b-478c-8ef1-fd6ecd348cfe",
+  "https://images.blocketcdn.se/dynamic/default/item/28879534/6d44a2d6-49bb-4b7f-927a-f168807d3bef",
+  "https://images.blocketcdn.se/dynamic/default/item/28879534/d7facb9a-96fd-4b1f-bdcb-e6eb0472ee1f"
+ ],
+ "last_seen": "2026-12-10T08:02:43+00:00",
+ "lat": 59.02,
+ "length_ft": 17,
+ "llm": {
+  "at": "2026-12-10",
+  "model": "qwen7b-q4km",
+  "result": {
+   "boat_year": null,
+   "engine_hours": null,
+   "engine_hp": 75,
+   "engine_maker": "Mariner",
+   "engine_type": "outboard",
+   "engine_year": null,
+   "engine_year_evidence": "Motortillverkare: Mariner, Motortyp: Utombordare, Motorn uppgavs vara från 1984 när jag köpte båten.",
+   "engine_year_rejected": 1984,
+   "equipment": {
+    "ekolod": "not_mentioned",
+    "elmotor": "not_mentioned",
+    "hjalpmotor": "not_mentioned",
+    "hydraulstyrning": "not_mentioned",
+    "inverter": "not_mentioned",
+    "kapell": "not_mentioned",
+    "landstrom": "not_mentioned",
+    "plotter": "not_mentioned",
+    "radar": "not_mentioned",
+    "solpanel": "not_mentioned",
+    "stereo": "not_mentioned",
+    "trailer": "excluded",
+    "varmare": "not_mentioned",
+    "vhf": "not_mentioned",
+    "vinsch": "not_mentioned",
+    "vinterkapell": "not_mentioned"
+   }
+  },
+  "text_sha": "cdc25dbf6d0aebe0"
+ },
+ "location": "Katrineholm",
+ "lon": 16.1,
+ "make": "Ryds",
+ "max_speed": null,
+ "motor_fuel": null,
+ "motor_size": 75.0,
+ "motor_type": "Utombordare",
+ "organisation_name": null,
+ "page": {
+  "description_chars": 472,
+  "fetched_ts": 1796889977404,
+  "text_sha": "cdc25dbf6d0aebe0"
+ },
+ "price": 18000,
+ "price_history": [
+  {
+   "date": "2026-12-10",
+   "price": 18000
+  }
+ ],
+ "specs": {
+  "Båtens plats": "Sverige",
+  "Längd i fot": "17 fot",
+  "Modell": "530",
+  "Modellår": "1990",
+  "Motor inkluderad": "Ja",
+  "Motorstorlek": "75 hk",
+  "Motortillverkare": "Mariner",
+  "Motortyp": "Utombordare",
+  "Märke": "Ryds",
+  "Sittplatser": "5",
+  "Sovplatser": "2",
+  "Typ": "Daycruiser"
+ },
+ "status": "active",
+ "url": "https://www.blocket.se/mobility/item/28879534",
+ "width_cm": 0,
+ "year": 1990
+}

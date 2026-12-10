@@ -58,7 +58,7 @@
  "image_urls": [
   "https://media.se.klaravik.com/public/productimages/eb/2d/3178583/extrabilder76739426_large.jpg?v=1796298220"
  ],
- "last_seen": "2026-12-09",
+ "last_seen": "2026-12-10",
  "lat": 56.67,
  "length_ft": 17.1,
  "llm": {
@@ -101,7 +101,7 @@
  "motor_type": null,
  "page": {
   "description_chars": 472,
-  "fetched_ts": 1796803580899,
+  "fetched_ts": 1796889988616,
   "text_sha": "ddf7a00d14360034"
  },
  "price": 5900,
