@@ -97,6 +97,7 @@
  "motor_fuel": "Bensin",
  "motor_size": null,
  "motor_type": "Inombordare",
+ "not_in_search_since": "2026-12-11",
  "organisation_name": null,
  "page": {
   "description_chars": 747,
@@ -110,6 +111,11 @@
    "price": 110000
   }
  ],
+ "sold": {
+  "date": "2026-12-11",
+  "days_seen": 15,
+  "last_price": 110000
+ },
  "specs": {
   "Bredd": "215 cm",
   "Båtens plats": "Sverige",
@@ -126,7 +132,7 @@
   "Sovplatser": "3",
   "Typ": "Daycruiser"
  },
- "status": "active",
+ "status": "sold",
  "url": "https://www.blocket.se/mobility/item/28544213",
  "width_cm": 215,
  "year": 2007

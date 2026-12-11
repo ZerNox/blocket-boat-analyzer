@@ -1,0 +1,105 @@
+{
+ "ad_id": 28902665,
+ "boat_class": "Daycruiser",
+ "changed_ts": 1796920681000,
+ "dealer_segment": "Privat",
+ "extraction": {
+  "boat_year": 2015,
+  "boat_year_source": "spec",
+  "engine_hours": null,
+  "engine_hp": null,
+  "engine_hp_source": null,
+  "engine_maker": null,
+  "engine_stroke": null,
+  "engine_type": "none",
+  "engine_type_evidence": null,
+  "engine_type_source": "rule:text",
+  "engine_year": null,
+  "engine_year_est": 2015,
+  "engine_year_est_reason": "antar originalmotor",
+  "engine_year_evidence": null,
+  "engine_year_source": null,
+  "equipment": {
+   "hydraulstyrning": {
+    "evidence": "hydraulstyrning och plotter sitter i båten och medföljer.",
+    "included": true
+   },
+   "kapell": {
+    "evidence": "Kapellet är också bra skick.",
+    "included": true
+   },
+   "plotter": {
+    "evidence": "hydraulstyrning och plotter sitter i båten och medföljer.",
+    "included": true
+   }
+  },
+  "hull": "cabin",
+  "hull_certain": true,
+  "hull_evidence": "dom stora.\nSaknar dynor i ruffen och dynan i baksoffan\nAnnars är båten i ganska bra skick. Kapellet är ock",
+  "hull_source": "rule:text",
+  "llm_reasons": [],
+  "needs_llm": false,
+  "red_flags": [],
+  "rules_version": 8,
+  "swap_offered": true
+ },
+ "first_seen": "2026-12-11T08:02:41+00:00",
+ "found_by": [
+  "kategori"
+ ],
+ "heading": "Sandström 570 D Cruiser (utan motor) projekt",
+ "image": "https://images.blocketcdn.se/dynamic/default/item/28902665/fa4e674d-4a3c-443f-8f0e-fc34a198605c",
+ "image_urls": [
+  "https://images.blocketcdn.se/dynamic/default/item/28902665/fa4e674d-4a3c-443f-8f0e-fc34a198605c",
+  "https://images.blocketcdn.se/dynamic/default/item/28902665/468726ef-9439-4aff-bb65-83eb18fddcf2",
+  "https://images.blocketcdn.se/dynamic/default/item/28902665/06e5386c-34df-46d2-8a3e-bed39fbd0f47",
+  "https://images.blocketcdn.se/dynamic/default/item/28902665/b8fc217c-8e02-45f9-bbf7-57360faf377b",
+  "https://images.blocketcdn.se/dynamic/default/item/28902665/d3525a23-feaf-475d-be5e-117d4cdfa69b",
+  "https://images.blocketcdn.se/dynamic/default/item/28902665/469aecab-4600-4803-9e34-c2fb2e434342",
+  "https://images.blocketcdn.se/dynamic/default/item/28902665/5d45eac4-a5b4-452a-acc2-1268a20dec69",
+  "https://images.blocketcdn.se/dynamic/default/item/28902665/c1f6fead-f53a-49ac-bdcc-484c940e8975",
+  "https://images.blocketcdn.se/dynamic/default/item/28902665/3f1fdd26-55a9-43f5-bf89-68176bd6c472",
+  "https://images.blocketcdn.se/dynamic/default/item/28902665/3d82b8f6-7825-4f45-b42c-aef69fc692b3",
+  "https://images.blocketcdn.se/dynamic/default/item/28902665/51c0bf1c-c34a-4cd3-ada6-52519df20008"
+ ],
+ "last_seen": "2026-12-11T08:02:41+00:00",
+ "lat": 58.21,
+ "length_ft": 19,
+ "location": "Valdemarsvik",
+ "lon": 16.72,
+ "make": "Sandström",
+ "max_speed": null,
+ "motor_fuel": null,
+ "motor_size": null,
+ "motor_type": "Annat",
+ "organisation_name": null,
+ "page": {
+  "description_chars": 500,
+  "fetched_ts": 1796976369308,
+  "text_sha": "ea9338c332e3087e"
+ },
+ "price": 59000,
+ "price_history": [
+  {
+   "date": "2026-12-11",
+   "price": 59000
+  }
+ ],
+ "specs": {
+  "Bredd": "225 cm",
+  "Båtens plats": "Sverige",
+  "Längd i fot": "19 fot",
+  "Modell": "570 d cruiser",
+  "Modellår": "2015",
+  "Motortyp": "Annat",
+  "Märke": "Sandström",
+  "Sittplatser": "5",
+  "Skrovmaterial": "Glasfiber",
+  "Sovplatser": "2",
+  "Typ": "Daycruiser"
+ },
+ "status": "active",
+ "url": "https://www.blocket.se/mobility/item/28902665",
+ "width_cm": 225,
+ "year": 2015
+}

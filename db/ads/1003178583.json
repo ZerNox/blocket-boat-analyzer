@@ -1,12 +1,12 @@
 {
  "ad_id": 1003178583,
  "auction": {
-  "bid": 3200,
+  "bid": 5200,
   "close": "2026-12-14T11:45:00+01:00",
   "ended": false,
   "fee": 1520,
   "margin_scheme": false,
-  "next_bid": 3400,
+  "next_bid": 5400,
   "reserve_reached": false,
   "start": "2026-12-07T09:00:00+01:00",
   "vat": 25
@@ -58,7 +58,7 @@
  "image_urls": [
   "https://media.se.klaravik.com/public/productimages/eb/2d/3178583/extrabilder76739426_large.jpg?v=1796298220"
  ],
- "last_seen": "2026-12-10",
+ "last_seen": "2026-12-11",
  "lat": 56.67,
  "length_ft": 17.1,
  "llm": {
@@ -101,10 +101,10 @@
  "motor_type": null,
  "page": {
   "description_chars": 472,
-  "fetched_ts": 1796889988616,
+  "fetched_ts": 1796976378815,
   "text_sha": "ddf7a00d14360034"
  },
- "price": 5900,
+ "price": 8400,
  "price_history": [
   {
    "bid": 100,
@@ -115,6 +115,11 @@
    "bid": 3200,
    "date": "2026-12-09",
    "price": 5900
+  },
+  {
+   "bid": 5200,
+   "date": "2026-12-11",
+   "price": 8400
   }
  ],
  "source": "klaravik",

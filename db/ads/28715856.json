@@ -65,7 +65,7 @@
   "https://images.blocketcdn.se/dynamic/default/item/28715856/7932d0d9-7a48-4cd7-bcf8-e519540886b0",
   "https://images.blocketcdn.se/dynamic/default/item/28715856/cd144d36-4ab7-4758-82f8-b705c218df91"
  ],
- "last_seen": "2026-12-10T08:02:43+00:00",
+ "last_seen": "2026-12-11T08:02:41+00:00",
  "lat": 58.68,
  "length_ft": 18,
  "location": "Tanumshede",
@@ -78,7 +78,7 @@
  "organisation_name": null,
  "page": {
   "description_chars": 1696,
-  "fetched_ts": 1796285193766,
+  "fetched_ts": 1796976367748,
   "text_sha": "742b9299b3b37674"
  },
  "price": 69000,

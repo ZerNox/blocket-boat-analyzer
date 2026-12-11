@@ -54,7 +54,7 @@
   "https://images.blocketcdn.se/dynamic/default/item/22581453/60e6f6be-3a27-4d4b-bcd8-ce0463db31d8",
   "https://images.blocketcdn.se/dynamic/default/item/22581453/0cf252f2-37a8-4403-a673-4957f9d612bd"
  ],
- "last_seen": "2026-12-10T08:02:43+00:00",
+ "last_seen": "2026-12-11T08:02:41+00:00",
  "lat": 67.15,
  "length_ft": 20,
  "llm": {
@@ -99,7 +99,7 @@
  "organisation_name": null,
  "page": {
   "description_chars": 121,
-  "fetched_ts": 1796285181693,
+  "fetched_ts": 1796976359491,
   "text_sha": "13beea06a5557f59"
  },
  "price": 75500,
