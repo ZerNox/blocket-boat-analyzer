@@ -102,6 +102,7 @@
  "motor_fuel": "Bensin",
  "motor_size": 70.0,
  "motor_type": "Utombordare",
+ "not_in_search_since": "2026-12-12",
  "organisation_name": null,
  "page": {
   "description_chars": 378,
@@ -130,7 +131,7 @@
   "Sovplatser": "2",
   "Typ": "Kabinbåt"
  },
- "status": "active",
+ "status": "inactive",
  "url": "https://www.blocket.se/mobility/item/27350538",
  "width_cm": 0,
  "year": 1978
