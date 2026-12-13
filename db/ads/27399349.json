@@ -95,6 +95,7 @@
  "motor_fuel": "Bensin",
  "motor_size": null,
  "motor_type": "Inombordare",
+ "not_in_search_since": "2026-12-13",
  "organisation_name": null,
  "page": {
   "description_chars": 68,
@@ -125,7 +126,7 @@
   "Typ": "Daycruiser",
   "Vikt": "2 000 kg"
  },
- "status": "active",
+ "status": "inactive",
  "url": "https://www.blocket.se/mobility/item/27399349",
  "width_cm": 0,
  "year": 2001

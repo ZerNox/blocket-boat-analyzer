@@ -74,6 +74,7 @@
  "motor_fuel": "Bensin",
  "motor_size": 80.0,
  "motor_type": "Utombordare",
+ "not_in_search_since": "2026-12-13",
  "organisation_name": null,
  "page": {
   "description_chars": 1133,
@@ -91,6 +92,11 @@
    "price": 85900
   }
  ],
+ "sold": {
+  "date": "2026-12-13",
+  "days_seen": 13,
+  "last_price": 85900
+ },
  "specs": {
   "Bredd": "215 cm",
   "Båtens plats": "Sverige",
@@ -108,7 +114,7 @@
   "Typ": "Hyttbåt",
   "Vikt": "520 kg"
  },
- "status": "active",
+ "status": "sold",
  "url": "https://www.blocket.se/mobility/item/28629740",
  "width_cm": 215,
  "year": 1988
