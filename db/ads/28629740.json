@@ -64,7 +64,7 @@
   "https://images.blocketcdn.se/dynamic/default/item/28629740/55e0eb63-2c89-4145-82c4-a9799dfc6dfd",
   "https://images.blocketcdn.se/dynamic/default/item/28629740/7cc26d5a-417d-49e3-a123-763bf0e6afd2"
  ],
- "last_seen": "2026-12-12T08:02:41+00:00",
+ "last_seen": "2026-12-14T08:02:40+00:00",
  "lat": 59.61,
  "length_ft": 18,
  "location": "Lindesberg",
@@ -114,7 +114,7 @@
   "Typ": "Hyttbåt",
   "Vikt": "520 kg"
  },
- "status": "sold",
+ "status": "active",
  "url": "https://www.blocket.se/mobility/item/28629740",
  "width_cm": 215,
  "year": 1988
