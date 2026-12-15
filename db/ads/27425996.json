@@ -51,6 +51,7 @@
  "motor_fuel": null,
  "motor_size": null,
  "motor_type": null,
+ "not_in_search_since": "2026-12-15",
  "organisation_name": null,
  "page": {
   "description_chars": 536,
@@ -75,7 +76,7 @@
   "Märke": "Uttern",
   "Typ": "Styrpulpetbåt"
  },
- "status": "active",
+ "status": "inactive",
  "url": "https://www.blocket.se/mobility/item/27425996",
  "width_cm": 0,
  "year": 2004

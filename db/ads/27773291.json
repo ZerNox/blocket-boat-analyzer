@@ -99,6 +99,7 @@
  "motor_fuel": "Bensin",
  "motor_size": 70.0,
  "motor_type": "Utombordare",
+ "not_in_search_since": "2026-12-15",
  "organisation_name": null,
  "page": {
   "description_chars": 1270,
@@ -116,6 +117,11 @@
    "price": 35000
   }
  ],
+ "sold": {
+  "date": "2026-12-15",
+  "days_seen": 47,
+  "last_price": 35000
+ },
  "specs": {
   "Båtens plats": "Sverige",
   "Drivmedel": "Bensin",
@@ -133,7 +139,7 @@
   "Toppfart": "30 knop",
   "Typ": "Kabinbåt"
  },
- "status": "active",
+ "status": "sold",
  "url": "https://www.blocket.se/mobility/item/27773291",
  "width_cm": 0,
  "year": 1978

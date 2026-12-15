@@ -1,0 +1,123 @@
+{
+ "ad_id": 28987344,
+ "boat_class": "Hyttbåt",
+ "changed_ts": 1797245577000,
+ "dealer_segment": "Privat",
+ "extraction": {
+  "boat_year": 1970,
+  "boat_year_source": "spec",
+  "engine_hours": 20,
+  "engine_hp": null,
+  "engine_hp_source": null,
+  "engine_maker": "Yanmar",
+  "engine_stroke": null,
+  "engine_type": "inboard",
+  "engine_type_evidence": null,
+  "engine_type_source": "rule:spec",
+  "engine_year": null,
+  "engine_year_est": 1970,
+  "engine_year_est_reason": "antar originalmotor",
+  "engine_year_evidence": null,
+  "engine_year_source": null,
+  "equipment": {},
+  "hull": "cabin",
+  "hull_certain": true,
+  "hull_evidence": "l fiskebåt, med renoverad hytt. Båten har stått utomhus under pressenning det senaste året, men har tidiga",
+  "hull_source": "rule:text",
+  "llm_reasons": [
+   "no engine year found"
+  ],
+  "needs_llm": true,
+  "red_flags": [
+   "project"
+  ],
+  "rules_version": 8,
+  "swap_offered": false
+ },
+ "first_seen": "2026-12-15T08:02:52+00:00",
+ "found_by": [
+  "kategori"
+ ],
+ "heading": "Stålbåt med yanmar 2QM20H",
+ "image": "https://images.blocketcdn.se/dynamic/default/item/28987344/8517790c-392d-4c72-9a76-04454d33e3e4",
+ "image_urls": [
+  "https://images.blocketcdn.se/dynamic/default/item/28987344/8517790c-392d-4c72-9a76-04454d33e3e4",
+  "https://images.blocketcdn.se/dynamic/default/item/28987344/f852af75-9b7d-4be3-bbb0-88d1267e9b2d",
+  "https://images.blocketcdn.se/dynamic/default/item/28987344/8d1bf570-6cd7-4924-9f7e-5e3f4b0c7d05",
+  "https://images.blocketcdn.se/dynamic/default/item/28987344/579d7888-7737-4409-9f8d-0140b36a4e59",
+  "https://images.blocketcdn.se/dynamic/default/item/28987344/0e8e0721-fe98-41e0-a821-f862cff3c06a",
+  "https://images.blocketcdn.se/dynamic/default/item/28987344/3fa0e6e4-9360-4ee2-9114-d61f4cdf5434",
+  "https://images.blocketcdn.se/dynamic/default/item/28987344/9c5e6fa7-73d9-4aad-96fc-8d9ac38232d9"
+ ],
+ "last_seen": "2026-12-15T08:02:52+00:00",
+ "lat": 58.14,
+ "length_ft": 21,
+ "llm": {
+  "at": "2026-12-15",
+  "model": "qwen7b-q4km",
+  "result": {
+   "boat_year": 1970,
+   "engine_hours": null,
+   "engine_hp": null,
+   "engine_maker": "Yanmar",
+   "engine_type": "inboard",
+   "engine_year": null,
+   "engine_year_evidence": "2QM20H + 20QM20HG",
+   "equipment": {
+    "ekolod": "not_mentioned",
+    "elmotor": "not_mentioned",
+    "hjalpmotor": "not_mentioned",
+    "hydraulstyrning": "not_mentioned",
+    "inverter": "not_mentioned",
+    "kapell": "not_mentioned",
+    "landstrom": "not_mentioned",
+    "plotter": "not_mentioned",
+    "radar": "not_mentioned",
+    "solpanel": "not_mentioned",
+    "stereo": "not_mentioned",
+    "trailer": "not_mentioned",
+    "varmare": "not_mentioned",
+    "vhf": "not_mentioned",
+    "vinsch": "not_mentioned",
+    "vinterkapell": "not_mentioned"
+   }
+  },
+  "text_sha": "4c84d6c73f5cd91a"
+ },
+ "location": "Rimforsa",
+ "lon": 15.68,
+ "make": "Övriga",
+ "max_speed": null,
+ "motor_fuel": "Diesel",
+ "motor_size": null,
+ "motor_type": "Inombordare",
+ "organisation_name": null,
+ "page": {
+  "description_chars": 812,
+  "fetched_ts": 1797321987847,
+  "text_sha": "4c84d6c73f5cd91a"
+ },
+ "price": 5000,
+ "price_history": [
+  {
+   "date": "2026-12-15",
+   "price": 5000
+  }
+ ],
+ "specs": {
+  "Båtens plats": "Sverige",
+  "Drivmedel": "Diesel",
+  "Längd i fot": "21 fot",
+  "Modellår": "1970",
+  "Motor inkluderad": "Ja",
+  "Motortillverkare": "Yanmar",
+  "Motortyp": "Inombordare",
+  "Märke": "Övriga",
+  "Skrovmaterial": "Annat",
+  "Typ": "Hyttbåt"
+ },
+ "status": "active",
+ "url": "https://www.blocket.se/mobility/item/28987344",
+ "width_cm": 0,
+ "year": 1970
+}

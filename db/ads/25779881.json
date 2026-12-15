@@ -93,6 +93,7 @@
  "motor_fuel": "Bensin",
  "motor_size": 100.0,
  "motor_type": "Utombordare",
+ "not_in_search_since": "2026-12-15",
  "organisation_name": null,
  "page": {
   "description_chars": 225,
@@ -121,7 +122,7 @@
   "Skrovmaterial": "Glasfiber",
   "Typ": "Annat"
  },
- "status": "active",
+ "status": "inactive",
  "url": "https://www.blocket.se/mobility/item/25779881",
  "width_cm": 225,
  "year": 1997

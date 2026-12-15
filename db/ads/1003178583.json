@@ -122,6 +122,12 @@
    "price": 8400
   }
  ],
+ "sold": {
+  "date": "2026-12-15",
+  "final_bid": 6200,
+  "last_price": 9650,
+  "reserve_reached": true
+ },
  "source": "klaravik",
  "specs": {
   "Antal nycklar": "1",
@@ -144,7 +150,7 @@
   "År enligt": "Säljare",
   "Årsmodell": "Information saknas"
  },
- "status": "active",
+ "status": "sold",
  "url": "https://www.klaravik.se/auktion/produkt/3178583-motorbat-uttern-520/",
  "vision": {
   "at": "2026-12-08",

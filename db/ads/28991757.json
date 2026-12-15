@@ -1,0 +1,123 @@
+{
+ "ad_id": 28991757,
+ "boat_class": "Daycruiser",
+ "changed_ts": 1797256364000,
+ "dealer_segment": "Privat",
+ "extraction": {
+  "boat_year": 2007,
+  "boat_year_source": "spec",
+  "engine_hours": 474,
+  "engine_hp": 4.3,
+  "engine_hp_source": "llm",
+  "engine_maker": "Mercruiser",
+  "engine_stroke": null,
+  "engine_type": "inboard",
+  "engine_type_evidence": null,
+  "engine_type_source": "rule:spec",
+  "engine_year": 2007,
+  "engine_year_est": 2007,
+  "engine_year_est_reason": "antar originalmotor",
+  "engine_year_evidence": "Säljer nu min Askeladden 645 Beetle från 2007 med MerCruiser 4,3 nypolerad.",
+  "engine_year_source": "llm",
+  "equipment": {},
+  "hull": "cabin",
+  "hull_certain": true,
+  "hull_evidence": "t trevlig och välplanerad daycruiser med gott om plats för familj och vänner. Askeladden 645 Beetle är kän",
+  "hull_source": "rule:text",
+  "llm_reasons": [
+   "no engine year found"
+  ],
+  "needs_llm": true,
+  "red_flags": [],
+  "rules_version": 8,
+  "swap_offered": false
+ },
+ "first_seen": "2026-12-15T08:02:52+00:00",
+ "found_by": [
+  "kategori"
+ ],
+ "heading": "Askeladden 645 Beetle - 2007 VINTERPRIS",
+ "image": "https://images.blocketcdn.se/dynamic/default/item/28991757/db48ffc8-18fa-4182-94b1-c1fb5c6077b9",
+ "image_urls": [
+  "https://images.blocketcdn.se/dynamic/default/item/28991757/db48ffc8-18fa-4182-94b1-c1fb5c6077b9",
+  "https://images.blocketcdn.se/dynamic/default/item/28991757/79b23130-7aa3-46b8-b3ea-c8739986bbd7",
+  "https://images.blocketcdn.se/dynamic/default/item/28991757/8fc8a48b-cebe-4e59-84b7-51fd2f545e13",
+  "https://images.blocketcdn.se/dynamic/default/item/28991757/5adad2f4-9c43-4cc9-807f-4dca10dbb3d0",
+  "https://images.blocketcdn.se/dynamic/default/item/28991757/511f4028-df59-4f5b-8bf2-1a49cac19d5a",
+  "https://images.blocketcdn.se/dynamic/default/item/28991757/5297c064-2e34-4c6f-97c6-44ad0a89f7fd"
+ ],
+ "last_seen": "2026-12-15T08:02:52+00:00",
+ "lat": 59.47,
+ "length_ft": 21,
+ "llm": {
+  "at": "2026-12-15",
+  "model": "qwen7b-q4km",
+  "result": {
+   "boat_year": 2007,
+   "engine_hours": 474,
+   "engine_hp": 4.3,
+   "engine_maker": "Mercruiser",
+   "engine_type": "inboard",
+   "engine_year": 2007,
+   "engine_year_evidence": "Säljer nu min Askeladden 645 Beetle från 2007 med MerCruiser 4,3 nypolerad.",
+   "equipment": {
+    "ekolod": "not_mentioned",
+    "elmotor": "not_mentioned",
+    "hjalpmotor": "not_mentioned",
+    "hydraulstyrning": "not_mentioned",
+    "inverter": "not_mentioned",
+    "kapell": "not_mentioned",
+    "landstrom": "not_mentioned",
+    "plotter": "not_mentioned",
+    "radar": "not_mentioned",
+    "solpanel": "not_mentioned",
+    "stereo": "not_mentioned",
+    "trailer": "not_mentioned",
+    "varmare": "not_mentioned",
+    "vhf": "not_mentioned",
+    "vinsch": "not_mentioned",
+    "vinterkapell": "not_mentioned"
+   }
+  },
+  "text_sha": "6389d06572259de8"
+ },
+ "location": "Åkersberga",
+ "lon": 18.25,
+ "make": "Askeladden",
+ "max_speed": null,
+ "motor_fuel": null,
+ "motor_size": null,
+ "motor_type": "Inombordare",
+ "organisation_name": null,
+ "page": {
+  "description_chars": 744,
+  "fetched_ts": 1797321989186,
+  "text_sha": "6389d06572259de8"
+ },
+ "price": 185000,
+ "price_history": [
+  {
+   "date": "2026-12-15",
+   "price": 185000
+  }
+ ],
+ "specs": {
+  "Bredd": "250 cm",
+  "Båtens plats": "Sverige",
+  "Färg": "Vit/Blå",
+  "Längd i fot": "21 fot",
+  "Modell": "Beetle 645",
+  "Modellår": "2007",
+  "Motor inkluderad": "Ja",
+  "Motortillverkare": "Mercruiser",
+  "Motortyp": "Inombordare",
+  "Märke": "Askeladden",
+  "Sittplatser": "8",
+  "Sovplatser": "4",
+  "Typ": "Daycruiser"
+ },
+ "status": "active",
+ "url": "https://www.blocket.se/mobility/item/28991757",
+ "width_cm": 250,
+ "year": 2007
+}

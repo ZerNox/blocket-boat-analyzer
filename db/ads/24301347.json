@@ -96,6 +96,7 @@
  "motor_fuel": null,
  "motor_size": null,
  "motor_type": null,
+ "not_in_search_since": "2026-12-15",
  "organisation_name": null,
  "page": {
   "description_chars": 233,
@@ -116,7 +117,7 @@
   "Märke": "H-Båt",
   "Typ": "Kabinbåt"
  },
- "status": "active",
+ "status": "inactive",
  "url": "https://www.blocket.se/mobility/item/24301347",
  "width_cm": 0,
  "year": 1990
