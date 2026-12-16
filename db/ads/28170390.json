@@ -76,6 +76,7 @@
  "motor_fuel": "Bensin",
  "motor_size": 60.0,
  "motor_type": "Utombordare",
+ "not_in_search_since": "2026-12-16",
  "organisation_name": null,
  "page": {
   "description_chars": 1093,
@@ -89,6 +90,11 @@
    "price": 298000
   }
  ],
+ "sold": {
+  "date": "2026-12-16",
+  "days_seen": 26,
+  "last_price": 298000
+ },
  "specs": {
   "Bredd": "205 cm",
   "Båtens plats": "Sverige",
@@ -108,7 +114,7 @@
   "Typ": "Kabinbåt",
   "Vikt": "530 kg"
  },
- "status": "active",
+ "status": "sold",
  "url": "https://www.blocket.se/mobility/item/28170390",
  "width_cm": 205,
  "year": 2025
