@@ -50,6 +50,7 @@
  "motor_fuel": "Diesel",
  "motor_size": 43.0,
  "motor_type": "Inombordare",
+ "not_in_search_since": "2026-12-17",
  "organisation_name": null,
  "page": {
   "description_chars": 15,
@@ -81,7 +82,7 @@
   "Typ": "Hyttbåt",
   "Vikt": "1 500 kg"
  },
- "status": "active",
+ "status": "inactive",
  "url": "https://www.blocket.se/mobility/item/28731464",
  "width_cm": 2500,
  "year": 1995

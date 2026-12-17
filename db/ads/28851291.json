@@ -63,7 +63,7 @@
   "https://images.blocketcdn.se/dynamic/default/item/28851291/011245e0-30b0-447b-83bb-35888a9a5fa0",
   "https://images.blocketcdn.se/dynamic/default/item/28851291/eb6ab936-bc29-4991-9af3-6d3ed45c4e32"
  ],
- "last_seen": "2026-12-16T08:02:37+00:00",
+ "last_seen": "2026-12-17T08:02:35+00:00",
  "lat": 59.6,
  "length_ft": 20,
  "location": "Grillby",
@@ -76,7 +76,7 @@
  "organisation_name": null,
  "page": {
   "description_chars": 1127,
-  "fetched_ts": 1796803570454,
+  "fetched_ts": 1797494757581,
   "text_sha": "9506d38616990719"
  },
  "price": 99000,
