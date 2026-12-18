@@ -1,0 +1,108 @@
+{
+ "ad_id": 1003358844,
+ "auction": {
+  "bid": 37000,
+  "close": "2026-12-22T12:13:00+01:00",
+  "ended": false,
+  "fee": 2210,
+  "margin_scheme": true,
+  "next_bid": 37500,
+  "reserve_reached": true,
+  "start": "2026-12-17T09:00:00+01:00",
+  "vat": 0
+ },
+ "boat_class": null,
+ "dealer_segment": "Auktion",
+ "extraction": {
+  "boat_year": null,
+  "boat_year_source": null,
+  "engine_hours": null,
+  "engine_hp": 190.0,
+  "engine_hp_source": "rule:text",
+  "engine_maker": null,
+  "engine_stroke": null,
+  "engine_type": "inboard",
+  "engine_type_evidence": "Volvo Penta 4,3 GL Motortyp: Inombordare Motoreffekt (kW / hk): 190 hk Drivmedel: Bensin Drivlina: Volvo Penta SX drev",
+  "engine_type_source": "rule:text",
+  "engine_year": 2002,
+  "engine_year_est": null,
+  "engine_year_est_reason": null,
+  "engine_year_evidence": "Motorbåt Ryds 23 WA Volvo Penta 4,3 GL Märke: Ryds Modell: 23 WA År: 2002 År enligt: Typskylt Båttyp: Motorbåt Mätarställning: Okänt CE-märkt: Ja Skrovnummer: Okänt Serienummer mo…",
+  "engine_year_source": "rule:text",
+  "equipment": {
+   "plotter": {
+    "evidence": "Plotter",
+    "included": true
+   },
+   "vinsch": {
+    "evidence": "Ankarspel",
+    "included": true
+   }
+  },
+  "hull": "cabin",
+  "hull_certain": true,
+  "hull_evidence": "Motorbåt Ryds 23 WA Volvo Penta 4,3 GL",
+  "hull_source": "rule:model",
+  "llm_reasons": [],
+  "needs_llm": false,
+  "red_flags": [],
+  "rules_version": 8,
+  "swap_offered": false
+ },
+ "first_seen": "2026-12-18",
+ "found_by": [
+  "klaravik",
+  "ryds 23"
+ ],
+ "heading": "Motorbåt Ryds 23 WA Volvo Penta 4,3 GL",
+ "image": "https://media.se.klaravik.com/public/productimages/1e/57/3358844/extrabilder76947929_large.jpg?v=1797415258",
+ "image_urls": [
+  "https://media.se.klaravik.com/public/productimages/1e/57/3358844/extrabilder76947929_large.jpg?v=1797415258"
+ ],
+ "last_seen": "2026-12-18",
+ "lat": 57.71,
+ "length_ft": 24.0,
+ "location": "Göteborg",
+ "lon": 11.97,
+ "make": "Ryds",
+ "motor_size": 190.0,
+ "motor_type": null,
+ "page": {
+  "description_chars": 547,
+  "fetched_ts": 1797581174150,
+  "text_sha": "7a01b5584218b939"
+ },
+ "price": 39762,
+ "price_history": [
+  {
+   "bid": 37000,
+   "date": "2026-12-18",
+   "price": 39762
+  }
+ ],
+ "source": "klaravik",
+ "specs": {
+  "Antal nycklar": "1",
+  "Bredd (m)": "Ca 2,4",
+  "Båttyp": "Motorbåt",
+  "Drivlina": "Volvo Penta",
+  "Drivmedel": "Bensin",
+  "GL Motortyp": "Inombordare",
+  "GL Märke": "Ryds",
+  "Ja Skrovnummer": "Okänt",
+  "Lasthjälpsinformation Lasthjälp": "Lasthjälp i överenskommelse med säljaren",
+  "Modell": "23",
+  "Motor": "Volvo Penta 4,3",
+  "Motoreffekt (kW / hk)": "190 hk",
+  "Märke": "Ryds",
+  "Mätarställning": "Okänt CE-märkt:",
+  "SX drev Mått och vikt Längd (m)": "Ca 7,3",
+  "Serienummer motor": "Okänt",
+  "Utrustad med": "- Ankare - Drev - Dynor - Plotter - Självläns - Sköld - Ankarspel - Trimplan",
+  "WA År": "2002",
+  "År enligt": "Typskylt"
+ },
+ "status": "active",
+ "url": "https://www.klaravik.se/auktion/produkt/3358844-motorbat-ryds-23-wa-volvo-penta-43-gl/",
+ "year": null
+}
