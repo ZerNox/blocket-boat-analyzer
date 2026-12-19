@@ -59,7 +59,7 @@
  "image_urls": [
   "https://media.se.klaravik.com/public/productimages/1e/57/3358844/extrabilder76947929_large.jpg?v=1797415258"
  ],
- "last_seen": "2026-12-18",
+ "last_seen": "2026-12-19",
  "lat": 57.71,
  "length_ft": 24.0,
  "location": "Göteborg",
@@ -69,7 +69,7 @@
  "motor_type": null,
  "page": {
   "description_chars": 547,
-  "fetched_ts": 1797581174150,
+  "fetched_ts": 1797667577303,
   "text_sha": "7a01b5584218b939"
  },
  "price": 39762,

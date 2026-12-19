@@ -104,6 +104,7 @@
  "motor_fuel": "Bensin",
  "motor_size": 40.0,
  "motor_type": "Utombordare",
+ "not_in_search_since": "2026-12-19",
  "organisation_name": null,
  "page": {
   "description_chars": 347,
@@ -136,7 +137,7 @@
   "Skrovmaterial": "Glasfiber",
   "Typ": "Daycruiser"
  },
- "status": "active",
+ "status": "inactive",
  "url": "https://www.blocket.se/mobility/item/27542395",
  "width_cm": 180,
  "year": 1978
