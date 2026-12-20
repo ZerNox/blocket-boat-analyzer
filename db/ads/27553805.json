@@ -69,6 +69,7 @@
  "motor_fuel": null,
  "motor_size": null,
  "motor_type": null,
+ "not_in_search_since": "2026-12-20",
  "organisation_name": null,
  "page": {
   "description_chars": 198,
@@ -95,7 +96,7 @@
   "Märke": "Finnsport",
   "Typ": "Kabinbåt"
  },
- "status": "active",
+ "status": "inactive",
  "url": "https://www.blocket.se/mobility/item/27553805",
  "width_cm": 0,
  "year": 1991

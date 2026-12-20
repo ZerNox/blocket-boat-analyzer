@@ -1,0 +1,38 @@
+{
+ "ad_id": 29101151,
+ "boat_class": "Daycruiser",
+ "changed_ts": 1797711871000,
+ "dealer_segment": "Privat",
+ "first_seen": "2026-12-20T08:02:36+00:00",
+ "found_by": [
+  "kategori"
+ ],
+ "heading": "FORSLUND CAMILLA 1961 VINTERPROJEKT TILL VINTERPRIS VÄRMDÖ DJURÖ VINDÖ",
+ "image": "https://images.blocketcdn.se/dynamic/default/item/29101151/79d290cd-a622-43ba-b85a-f68f970278de",
+ "image_urls": [
+  "https://images.blocketcdn.se/dynamic/default/item/29101151/79d290cd-a622-43ba-b85a-f68f970278de",
+  "https://images.blocketcdn.se/dynamic/default/item/29101151/164168bb-5b0b-405d-b4ca-956992cfa05b"
+ ],
+ "last_seen": "2026-12-20T08:02:36+00:00",
+ "lat": 59.36,
+ "length_ft": 18,
+ "location": "Djurhamn",
+ "lon": 18.66,
+ "make": "Chris Craft",
+ "max_speed": 35,
+ "motor_fuel": "Bensin",
+ "motor_size": 80.0,
+ "motor_type": "Inombordare",
+ "organisation_name": null,
+ "price": 25000,
+ "price_history": [
+  {
+   "date": "2026-12-20",
+   "price": 25000
+  }
+ ],
+ "status": "gone",
+ "url": "https://www.blocket.se/mobility/item/29101151",
+ "width_cm": 240,
+ "year": 1961
+}
