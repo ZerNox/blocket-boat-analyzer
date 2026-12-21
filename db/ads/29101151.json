@@ -3,6 +3,35 @@
  "boat_class": "Daycruiser",
  "changed_ts": 1797711871000,
  "dealer_segment": "Privat",
+ "extraction": {
+  "boat_year": 1961,
+  "boat_year_source": "spec",
+  "engine_hours": null,
+  "engine_hp": 18,
+  "engine_hp_source": "llm",
+  "engine_maker": "VOLVO B18-B20",
+  "engine_stroke": null,
+  "engine_type": "inboard",
+  "engine_type_evidence": null,
+  "engine_type_source": "rule:spec",
+  "engine_year": null,
+  "engine_year_est": 1961,
+  "engine_year_est_reason": "antar originalmotor",
+  "engine_year_evidence": null,
+  "engine_year_source": null,
+  "equipment": {},
+  "hull": "cabin",
+  "hull_certain": true,
+  "hull_evidence": "Båttyp: Daycruiser",
+  "hull_source": "rule:spec",
+  "llm_reasons": [
+   "no engine year found"
+  ],
+  "needs_llm": true,
+  "red_flags": [],
+  "rules_version": 8,
+  "swap_offered": false
+ },
  "first_seen": "2026-12-20T08:02:36+00:00",
  "found_by": [
   "kategori"
@@ -11,11 +40,44 @@
  "image": "https://images.blocketcdn.se/dynamic/default/item/29101151/79d290cd-a622-43ba-b85a-f68f970278de",
  "image_urls": [
   "https://images.blocketcdn.se/dynamic/default/item/29101151/79d290cd-a622-43ba-b85a-f68f970278de",
-  "https://images.blocketcdn.se/dynamic/default/item/29101151/164168bb-5b0b-405d-b4ca-956992cfa05b"
+  "https://images.blocketcdn.se/dynamic/default/item/29101151/164168bb-5b0b-405d-b4ca-956992cfa05b",
+  "https://images.blocketcdn.se/dynamic/default/item/29101151/905faad0-9e1b-4922-986a-bf67323a702d"
  ],
- "last_seen": "2026-12-20T08:02:36+00:00",
+ "last_seen": "2026-12-21T08:02:35+00:00",
  "lat": 59.36,
  "length_ft": 18,
+ "llm": {
+  "at": "2026-12-21",
+  "model": "qwen7b-q4km",
+  "result": {
+   "boat_year": 1961,
+   "engine_hours": null,
+   "engine_hp": 18,
+   "engine_maker": "Volvo Penta",
+   "engine_type": "inboard",
+   "engine_year": null,
+   "engine_year_evidence": null,
+   "equipment": {
+    "ekolod": "not_mentioned",
+    "elmotor": "not_mentioned",
+    "hjalpmotor": "not_mentioned",
+    "hydraulstyrning": "not_mentioned",
+    "inverter": "not_mentioned",
+    "kapell": "not_mentioned",
+    "landstrom": "not_mentioned",
+    "plotter": "not_mentioned",
+    "radar": "not_mentioned",
+    "solpanel": "not_mentioned",
+    "stereo": "not_mentioned",
+    "trailer": "not_mentioned",
+    "varmare": "not_mentioned",
+    "vhf": "not_mentioned",
+    "vinsch": "not_mentioned",
+    "vinterkapell": "not_mentioned"
+   }
+  },
+  "text_sha": "4a26c593ad2c6eca"
+ },
  "location": "Djurhamn",
  "lon": 18.66,
  "make": "Chris Craft",
@@ -24,6 +86,11 @@
  "motor_size": 80.0,
  "motor_type": "Inombordare",
  "organisation_name": null,
+ "page": {
+  "description_chars": 980,
+  "fetched_ts": 1797840351258,
+  "text_sha": "4a26c593ad2c6eca"
+ },
  "price": 25000,
  "price_history": [
   {
@@ -31,7 +98,24 @@
    "price": 25000
   }
  ],
- "status": "gone",
+ "specs": {
+  "Bredd": "240 cm",
+  "Båtens plats": "Sverige",
+  "Drivmedel": "Bensin",
+  "Färg": "Vit Mahogny",
+  "Längd i fot": "18 fot",
+  "Modell": "Forslund Camilla",
+  "Modellår": "1961",
+  "Motor inkluderad": "Ja",
+  "Motorstorlek": "80 hk",
+  "Motortillverkare": "VOLVO B18-B20",
+  "Motortyp": "Inombordare",
+  "Märke": "Chris Craft",
+  "Sittplatser": "6",
+  "Toppfart": "35 knop",
+  "Typ": "Daycruiser"
+ },
+ "status": "active",
  "url": "https://www.blocket.se/mobility/item/29101151",
  "width_cm": 240,
  "year": 1961

@@ -91,6 +91,7 @@
  "motor_fuel": "Bensin",
  "motor_size": null,
  "motor_type": "Utombordare",
+ "not_in_search_since": "2026-12-21",
  "organisation_name": null,
  "page": {
   "description_chars": 600,
@@ -120,7 +121,7 @@
   "Toppfart": "206 knop",
   "Typ": "Daycruiser"
  },
- "status": "active",
+ "status": "inactive",
  "url": "https://www.blocket.se/mobility/item/27595882",
  "vision": {
   "at": "2026-10-23",
