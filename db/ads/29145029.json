@@ -1,0 +1,136 @@
+{
+ "ad_id": 29145029,
+ "boat_class": "Hyttbåt",
+ "changed_ts": 1797924469000,
+ "dealer_segment": "Privat",
+ "extraction": {
+  "boat_year": 1990,
+  "boat_year_source": "spec",
+  "engine_hours": null,
+  "engine_hp": 70.0,
+  "engine_hp_source": "rule:text",
+  "engine_maker": "Yamaha",
+  "engine_stroke": 2,
+  "engine_type": "outboard",
+  "engine_type_evidence": "k. Det har tidigare suttit en inombordsmotor i båten. Därav det stora och praktiska förvaringsutrymmet. Löstagbar mittto",
+  "engine_type_source": "llm",
+  "engine_year": null,
+  "engine_year_est": 1990,
+  "engine_year_est_reason": "antar originalmotor",
+  "engine_year_evidence": null,
+  "engine_year_source": null,
+  "equipment": {
+   "trailer": {
+    "evidence": "Uttern 600 med 70 hk Yamaha och trailer",
+    "included": true,
+    "kmh": 30
+   }
+  },
+  "hull": "cabin",
+  "hull_certain": true,
+  "hull_evidence": "Längd: 6 m\nBredd: 2,35 m\nHyttbåt i välanvänt bruksskick\n- Mindre badstege \n- Åror\n- Två länspumpar, en he",
+  "hull_source": "rule:text",
+  "llm_reasons": [
+   "declared outboard but text says 'inombordsmotor'",
+   "no engine year found"
+  ],
+  "needs_llm": true,
+  "red_flags": [],
+  "rules_version": 8,
+  "swap_offered": false
+ },
+ "first_seen": "2026-12-22T08:02:35+00:00",
+ "found_by": [
+  "kategori"
+ ],
+ "heading": "Uttern 600 med 70 hk Yamaha och trailer",
+ "image": "https://images.blocketcdn.se/dynamic/default/item/29145029/895235b5-0134-4755-b3e7-e078580fbc15",
+ "image_urls": [
+  "https://images.blocketcdn.se/dynamic/default/item/29145029/895235b5-0134-4755-b3e7-e078580fbc15",
+  "https://images.blocketcdn.se/dynamic/default/item/29145029/32f3c1ee-8b3b-42f8-b23f-448c408d1713",
+  "https://images.blocketcdn.se/dynamic/default/item/29145029/c38fafba-bd17-4839-88b4-4107246e2926",
+  "https://images.blocketcdn.se/dynamic/default/item/29145029/b4b4083f-a582-44b0-8e26-ce1571a638ac",
+  "https://images.blocketcdn.se/dynamic/default/item/29145029/95a4f1cb-9348-4fe1-877a-488475708e1c",
+  "https://images.blocketcdn.se/dynamic/default/item/29145029/abb8eb49-d608-481a-8c4a-c5c27832e50a",
+  "https://images.blocketcdn.se/dynamic/default/item/29145029/ef74a52d-de8b-4812-82bc-ba0c87151e05"
+ ],
+ "last_seen": "2026-12-22T08:02:35+00:00",
+ "lat": 56.69,
+ "length_ft": 20,
+ "llm": {
+  "at": "2026-12-22",
+  "model": "qwen7b-q4km",
+  "result": {
+   "boat_year": 1990,
+   "engine_hours": null,
+   "engine_hp": 70,
+   "engine_maker": "Yamaha",
+   "engine_type": "outboard",
+   "engine_year": null,
+   "engine_year_evidence": "köpt ny 2022",
+   "engine_year_rejected": 2022,
+   "equipment": {
+    "ekolod": "not_mentioned",
+    "elmotor": "not_mentioned",
+    "hjalpmotor": "not_mentioned",
+    "hydraulstyrning": "not_mentioned",
+    "inverter": "not_mentioned",
+    "kapell": "not_mentioned",
+    "landstrom": "not_mentioned",
+    "plotter": "not_mentioned",
+    "radar": "not_mentioned",
+    "solpanel": "not_mentioned",
+    "stereo": "not_mentioned",
+    "trailer": "included",
+    "varmare": "not_mentioned",
+    "vhf": "not_mentioned",
+    "vinsch": "not_mentioned",
+    "vinterkapell": "not_mentioned"
+   }
+  },
+  "text_sha": "62046106a3349640"
+ },
+ "location": "Kalmar",
+ "lon": 16.39,
+ "make": "Uttern",
+ "max_speed": 22,
+ "motor_fuel": "Bensin",
+ "motor_size": 70.0,
+ "motor_type": "Utombordare",
+ "organisation_name": null,
+ "page": {
+  "description_chars": 1404,
+  "fetched_ts": 1797926757351,
+  "text_sha": "62046106a3349640"
+ },
+ "price": 58000,
+ "price_history": [
+  {
+   "date": "2026-12-22",
+   "price": 58000
+  }
+ ],
+ "specs": {
+  "Bredd": "235 cm",
+  "Båtens plats": "Sverige",
+  "Djupgående": "70 cm",
+  "Drivmedel": "Bensin",
+  "Färg": "Vit/Orange",
+  "Längd i fot": "20 fot",
+  "Modell": "600",
+  "Modellår": "1990",
+  "Motorstorlek": "70 hk",
+  "Motortillverkare": "Yamaha",
+  "Motortyp": "Utombordare",
+  "Märke": "Uttern",
+  "Sittplatser": "2",
+  "Skrovmaterial": "Glasfiber",
+  "Toppfart": "22 knop",
+  "Typ": "Hyttbåt",
+  "Vikt": "700 kg"
+ },
+ "status": "active",
+ "url": "https://www.blocket.se/mobility/item/29145029",
+ "width_cm": 235,
+ "year": 1990
+}

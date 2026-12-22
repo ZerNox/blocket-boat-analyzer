@@ -1,0 +1,116 @@
+{
+ "ad_id": 29135330,
+ "boat_class": "Styrpulpetbåt",
+ "changed_ts": 1797864970000,
+ "dealer_segment": "Privat",
+ "extraction": {
+  "boat_year": 1995,
+  "boat_year_source": "spec",
+  "engine_hours": null,
+  "engine_hp": 75.0,
+  "engine_hp_source": "rule:text",
+  "engine_maker": "Edvinrude e-tec",
+  "engine_stroke": 2,
+  "engine_type": "outboard",
+  "engine_type_evidence": null,
+  "engine_type_source": "rule:spec",
+  "engine_year": 2008,
+  "engine_year_est": null,
+  "engine_year_est_reason": null,
+  "engine_year_evidence": "Edvinrude 75 hk E-tec (2-takt med elektronisk insprut) från 2008",
+  "engine_year_source": "rule:text",
+  "equipment": {
+   "ekolod": {
+    "evidence": "Ekolod/plotter",
+    "included": true
+   },
+   "kapell": {
+    "evidence": "Kapell för stolar vid förarplatsen",
+    "included": true
+   },
+   "plotter": {
+    "evidence": "Ekolod/plotter",
+    "included": true
+   }
+  },
+  "hull": "open",
+  "hull_certain": true,
+  "hull_evidence": "No enclosed space visible, only open cockpit and console.",
+  "hull_source": "bild",
+  "llm_reasons": [],
+  "needs_llm": false,
+  "red_flags": [],
+  "rules_version": 8,
+  "swap_offered": false
+ },
+ "first_seen": "2026-12-22T08:02:35+00:00",
+ "found_by": [
+  "Ryds 530"
+ ],
+ "heading": "Ryds 530 gt",
+ "image": "https://images.blocketcdn.se/dynamic/default/item/29135330/4f0f0a70-3016-46a0-8f42-f2f5901ed4e5",
+ "image_urls": [
+  "https://images.blocketcdn.se/dynamic/default/item/29135330/4f0f0a70-3016-46a0-8f42-f2f5901ed4e5",
+  "https://images.blocketcdn.se/dynamic/default/item/29135330/6149871e-73bc-46a5-a9bd-af7b1d8bef99",
+  "https://images.blocketcdn.se/dynamic/default/item/29135330/dd229db4-2467-44ac-9964-db14310f1fc3",
+  "https://images.blocketcdn.se/dynamic/default/item/29135330/8786e806-e2c9-427f-b375-58587243a334",
+  "https://images.blocketcdn.se/dynamic/default/item/29135330/e7867859-2fb9-4b27-b52b-a82ce1e797dd"
+ ],
+ "last_seen": "2026-12-22T08:02:35+00:00",
+ "lat": 58.42,
+ "length_ft": 17,
+ "location": "Uddevalla",
+ "lon": 12.02,
+ "make": "Ryds",
+ "max_speed": 30,
+ "motor_fuel": "Bensin",
+ "motor_size": 75.0,
+ "motor_type": "Utombordare",
+ "organisation_name": null,
+ "page": {
+  "description_chars": 566,
+  "fetched_ts": 1797926755767,
+  "text_sha": "43bf176539ef77cd"
+ },
+ "price": 72000,
+ "price_history": [
+  {
+   "date": "2026-12-22",
+   "price": 72000
+  }
+ ],
+ "specs": {
+  "Bredd": "220 cm",
+  "Båtens plats": "Sverige",
+  "Drivmedel": "Bensin",
+  "Längd i fot": "17 fot",
+  "Modell": "530 GT",
+  "Modellår": "1995",
+  "Motorstorlek": "75 hk",
+  "Motortillverkare": "Edvinrude e-tec",
+  "Motortyp": "Utombordare",
+  "Märke": "Ryds",
+  "Sittplatser": "9",
+  "Skrovmaterial": "Glasfiber",
+  "Toppfart": "30 knop",
+  "Typ": "Styrpulpetbåt",
+  "Vikt": "700 kg"
+ },
+ "status": "active",
+ "url": "https://www.blocket.se/mobility/item/29135330",
+ "vision": {
+  "at": "2026-12-22",
+  "images_sha": "88e6b83f87d14736",
+  "model": "Qwen3VL-8B-Instruct-Q4_K_M",
+  "result": {
+   "hull": "open",
+   "hull_evidence": "No enclosed space visible, only open cockpit and console.",
+   "hull_photo": 2
+  },
+  "tasks": [
+   "hull"
+  ]
+ },
+ "width_cm": 220,
+ "year": 1995
+}
