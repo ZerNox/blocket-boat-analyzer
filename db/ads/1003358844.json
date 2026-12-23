@@ -90,6 +90,12 @@
    "price": 53762
   }
  ],
+ "sold": {
+  "date": "2026-12-23",
+  "final_bid": 62500,
+  "last_price": 65262,
+  "reserve_reached": true
+ },
  "source": "klaravik",
  "specs": {
   "Antal nycklar": "1",
@@ -112,7 +118,7 @@
   "WA År": "2002",
   "År enligt": "Typskylt"
  },
- "status": "active",
+ "status": "sold",
  "url": "https://www.klaravik.se/auktion/produkt/3358844-motorbat-ryds-23-wa-volvo-penta-43-gl/",
  "year": null
 }

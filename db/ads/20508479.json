@@ -1,7 +1,7 @@
 {
  "ad_id": 20508479,
  "boat_class": "Hyttbåt",
- "changed_ts": 1791466246000,
+ "changed_ts": 1797930072000,
  "dealer_segment": "Privat",
  "extraction": {
   "boat_year": 1980,
@@ -53,7 +53,7 @@
   "https://images.blocketcdn.se/dynamic/default/item/20508479/410f17f2-7bbb-4fd8-8b9d-7828537f1086",
   "https://images.blocketcdn.se/dynamic/default/item/20508479/f948708a-ba93-4e41-a548-7e4dbae49d1e"
  ],
- "last_seen": "2026-12-07T08:02:44+00:00",
+ "last_seen": "2026-12-23T08:02:34+00:00",
  "lat": 58.54,
  "length_ft": 18,
  "llm": {
@@ -99,14 +99,18 @@
  "organisation_name": null,
  "page": {
   "description_chars": 270,
-  "fetched_ts": 1796198772085,
+  "fetched_ts": 1798013151322,
   "text_sha": "270e579b8722826e"
  },
- "price": 12500,
+ "price": 9500,
  "price_history": [
   {
    "date": "2026-10-09",
    "price": 12500
+  },
+  {
+   "date": "2026-12-23",
+   "price": 9500
   }
  ],
  "specs": {
@@ -127,7 +131,7 @@
   "Sovplatser": "3",
   "Typ": "Hyttbåt"
  },
- "status": "inactive",
+ "status": "active",
  "url": "https://www.blocket.se/mobility/item/20508479",
  "width_cm": 200,
  "year": 1980
