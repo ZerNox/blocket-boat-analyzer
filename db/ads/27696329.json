@@ -92,6 +92,7 @@
  "motor_fuel": "Bensin",
  "motor_size": 60.0,
  "motor_type": "Utombordare",
+ "not_in_search_since": "2026-12-25",
  "organisation_name": null,
  "page": {
   "description_chars": 123,
@@ -122,7 +123,7 @@
   "Toppfart": "25 knop",
   "Typ": "Kabinbåt"
  },
- "status": "active",
+ "status": "inactive",
  "url": "https://www.blocket.se/mobility/item/27696329",
  "width_cm": 210,
  "year": 1985
