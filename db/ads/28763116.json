@@ -1,0 +1,142 @@
+{
+ "ad_id": 28763116,
+ "boat_class": "Daycruiser",
+ "changed_ts": 1798274612000,
+ "dealer_segment": "Privat",
+ "extraction": {
+  "boat_year": 1989,
+  "boat_year_source": "spec",
+  "engine_hours": null,
+  "engine_hp": 50,
+  "engine_hp_source": "llm",
+  "engine_maker": "Yamaha",
+  "engine_stroke": null,
+  "engine_type": "outboard",
+  "engine_type_evidence": null,
+  "engine_type_source": "rule:spec",
+  "engine_year": null,
+  "engine_year_est": 1989,
+  "engine_year_est_reason": "antar originalmotor",
+  "engine_year_evidence": null,
+  "engine_year_source": null,
+  "equipment": {
+   "kapell": {
+    "evidence": "Båten kapell o inredning är i mycket bra skick!",
+    "included": true
+   }
+  },
+  "hull": "open",
+  "hull_certain": false,
+  "hull_evidence": "No enclosed space, just open cockpit with seats and console.",
+  "hull_source": "bild",
+  "llm_reasons": [
+   "no engine year found"
+  ],
+  "needs_llm": true,
+  "red_flags": [],
+  "rules_version": 8,
+  "swap_offered": false
+ },
+ "first_seen": "2026-12-27T08:02:31+00:00",
+ "found_by": [
+  "kategori"
+ ],
+ "heading": "Uttern 5000 dc",
+ "image": "https://images.blocketcdn.se/dynamic/default/item/28763116/7a35ac14-5af8-437d-a01f-40456f15e448",
+ "image_urls": [
+  "https://images.blocketcdn.se/dynamic/default/item/28763116/7a35ac14-5af8-437d-a01f-40456f15e448",
+  "https://images.blocketcdn.se/dynamic/default/item/28763116/190add74-2e4b-4aed-95a1-17a041cf974a",
+  "https://images.blocketcdn.se/dynamic/default/item/28763116/51947b63-9638-4c43-b1cb-6c8578049fcc",
+  "https://images.blocketcdn.se/dynamic/default/item/28763116/352546f8-e5b0-4210-bb66-ec50fe54c9de",
+  "https://images.blocketcdn.se/dynamic/default/item/28763116/90ce7d63-9851-4a2c-86c7-4e2436f77c7c"
+ ],
+ "last_seen": "2026-12-27T08:02:31+00:00",
+ "lat": 61.89,
+ "length_ft": 17,
+ "llm": {
+  "at": "2026-12-27",
+  "model": "qwen7b-q4km",
+  "result": {
+   "boat_year": 1989,
+   "engine_hours": null,
+   "engine_hp": 50,
+   "engine_maker": "Yamaha",
+   "engine_type": "outboard",
+   "engine_year": null,
+   "engine_year_evidence": null,
+   "equipment": {
+    "ekolod": "not_mentioned",
+    "elmotor": "not_mentioned",
+    "hjalpmotor": "not_mentioned",
+    "hydraulstyrning": "not_mentioned",
+    "inverter": "not_mentioned",
+    "kapell": "included",
+    "landstrom": "not_mentioned",
+    "plotter": "not_mentioned",
+    "radar": "not_mentioned",
+    "solpanel": "not_mentioned",
+    "stereo": "not_mentioned",
+    "trailer": "not_mentioned",
+    "varmare": "not_mentioned",
+    "vhf": "not_mentioned",
+    "vinsch": "not_mentioned",
+    "vinterkapell": "not_mentioned"
+   }
+  },
+  "text_sha": "708acb071048f781"
+ },
+ "location": "Stocka",
+ "lon": 17.36,
+ "make": "Uttern",
+ "max_speed": 35,
+ "motor_fuel": "Bensin",
+ "motor_size": 50.0,
+ "motor_type": "Utombordare",
+ "organisation_name": null,
+ "page": {
+  "description_chars": 281,
+  "fetched_ts": 1798358753599,
+  "text_sha": "708acb071048f781"
+ },
+ "price": 35000,
+ "price_history": [
+  {
+   "date": "2026-12-27",
+   "price": 35000
+  }
+ ],
+ "specs": {
+  "Båtens plats": "Sverige",
+  "Drivmedel": "Bensin",
+  "Färg": "Vit",
+  "Längd i fot": "17 fot",
+  "Modell": "5000dc",
+  "Modellår": "1989",
+  "Motorstorlek": "50 hk",
+  "Motortillverkare": "Yamaha",
+  "Motortyp": "Utombordare",
+  "Märke": "Uttern",
+  "Sittplatser": "4",
+  "Skrovmaterial": "Glasfiber",
+  "Sovplatser": "1",
+  "Toppfart": "35 knop",
+  "Typ": "Daycruiser"
+ },
+ "status": "active",
+ "url": "https://www.blocket.se/mobility/item/28763116",
+ "vision": {
+  "at": "2026-12-27",
+  "images_sha": "c4306b43df556b74",
+  "model": "Qwen3VL-8B-Instruct-Q4_K_M",
+  "result": {
+   "hull": "open",
+   "hull_evidence": "No enclosed space, just open cockpit with seats and console.",
+   "hull_photo": 3
+  },
+  "tasks": [
+   "hull"
+  ]
+ },
+ "width_cm": 0,
+ "year": 1989
+}
