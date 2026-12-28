@@ -64,6 +64,7 @@
  "motor_fuel": null,
  "motor_size": 90.0,
  "motor_type": "Utombordare",
+ "not_in_search_since": "2026-12-28",
  "organisation_name": null,
  "page": {
   "description_chars": 737,
@@ -91,7 +92,7 @@
   "Skrovmaterial": "Glasfiber",
   "Typ": "Daycruiser"
  },
- "status": "active",
+ "status": "inactive",
  "url": "https://www.blocket.se/mobility/item/19615877",
  "width_cm": 225,
  "year": 1996

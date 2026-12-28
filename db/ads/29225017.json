@@ -1,0 +1,102 @@
+{
+ "ad_id": 29225017,
+ "boat_class": "Daycruiser",
+ "changed_ts": 1798392995000,
+ "dealer_segment": "Privat",
+ "extraction": {
+  "boat_year": 2009,
+  "boat_year_source": "spec",
+  "engine_hours": null,
+  "engine_hp": null,
+  "engine_hp_source": null,
+  "engine_maker": "Mercruiser cumminsdiesel 2,0",
+  "engine_stroke": null,
+  "engine_type": "none",
+  "engine_type_evidence": null,
+  "engine_type_source": "rule:text",
+  "engine_year": null,
+  "engine_year_est": 2009,
+  "engine_year_est_reason": "antar originalmotor",
+  "engine_year_evidence": null,
+  "engine_year_source": null,
+  "equipment": {
+   "kapell": {
+    "evidence": "Akterkapell, nyskick",
+    "included": true
+   },
+   "plotter": {
+    "evidence": "Plotter Garmin 7 tum",
+    "included": true
+   },
+   "trailer": {
+    "evidence": "Bromsad trailer nybesiktigad och servad, alla slit delar bytta.",
+    "included": true,
+    "year": 2009
+   }
+  },
+  "hull": "cabin",
+  "hull_certain": true,
+  "hull_evidence": "Trailerbar Ryds 18 DC diesel-09",
+  "hull_source": "rule:model",
+  "llm_reasons": [],
+  "needs_llm": false,
+  "red_flags": [],
+  "rules_version": 8,
+  "swap_offered": false
+ },
+ "first_seen": "2026-12-28T08:02:33+00:00",
+ "found_by": [
+  "kategori"
+ ],
+ "heading": "Trailerbar Ryds 18 DC diesel-09",
+ "image": "https://images.blocketcdn.se/dynamic/default/item/29225017/3845c73e-0a42-4cd3-bcef-d10e38694e22",
+ "image_urls": [
+  "https://images.blocketcdn.se/dynamic/default/item/29225017/3845c73e-0a42-4cd3-bcef-d10e38694e22",
+  "https://images.blocketcdn.se/dynamic/default/item/29225017/ba459b09-eee2-49ba-85dc-9affdd789407",
+  "https://images.blocketcdn.se/dynamic/default/item/29225017/3c9238c7-0420-46d2-9664-2ffd75177146",
+  "https://images.blocketcdn.se/dynamic/default/item/29225017/30c73097-dace-453f-96fc-ccb500c0b130"
+ ],
+ "last_seen": "2026-12-28T08:02:33+00:00",
+ "lat": 59.24,
+ "length_ft": 18,
+ "location": "Örebro",
+ "lon": 15.24,
+ "make": "Ryds",
+ "max_speed": null,
+ "motor_fuel": "Diesel",
+ "motor_size": null,
+ "motor_type": "Inombordare",
+ "organisation_name": null,
+ "page": {
+  "description_chars": 805,
+  "fetched_ts": 1798445158949,
+  "text_sha": "f6df638a50ae7589"
+ },
+ "price": 220000,
+ "price_history": [
+  {
+   "date": "2026-12-28",
+   "price": 220000
+  }
+ ],
+ "specs": {
+  "Bredd": "217 cm",
+  "Båtens plats": "Sverige",
+  "Drivmedel": "Diesel",
+  "Färg": "Vit",
+  "Längd i fot": "18 fot",
+  "Modell": "Ryds 18 DC",
+  "Modellår": "2009",
+  "Motortillverkare": "Mercruiser cumminsdiesel 2,0",
+  "Motortyp": "Inombordare",
+  "Märke": "Ryds",
+  "Sittplatser": "5",
+  "Skrovmaterial": "Plast",
+  "Typ": "Daycruiser",
+  "Vikt": "970 kg"
+ },
+ "status": "active",
+ "url": "https://www.blocket.se/mobility/item/29225017",
+ "width_cm": 217,
+ "year": 2009
+}
