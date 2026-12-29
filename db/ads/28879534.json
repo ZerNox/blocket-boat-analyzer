@@ -94,6 +94,7 @@
  "motor_fuel": null,
  "motor_size": 75.0,
  "motor_type": "Utombordare",
+ "not_in_search_since": "2026-12-29",
  "organisation_name": null,
  "page": {
   "description_chars": 472,
@@ -107,6 +108,11 @@
    "price": 18000
   }
  ],
+ "sold": {
+  "date": "2026-12-29",
+  "days_seen": 19,
+  "last_price": 18000
+ },
  "specs": {
   "Båtens plats": "Sverige",
   "Längd i fot": "17 fot",
@@ -121,7 +127,7 @@
   "Sovplatser": "2",
   "Typ": "Daycruiser"
  },
- "status": "active",
+ "status": "sold",
  "url": "https://www.blocket.se/mobility/item/28879534",
  "width_cm": 0,
  "year": 1990

@@ -1,0 +1,88 @@
+{
+ "ad_id": 29252146,
+ "boat_class": "Daycruiser",
+ "changed_ts": 1798495733000,
+ "dealer_segment": "Privat",
+ "extraction": {
+  "boat_year": 1980,
+  "boat_year_source": "spec",
+  "engine_hours": null,
+  "engine_hp": null,
+  "engine_hp_source": null,
+  "engine_maker": null,
+  "engine_stroke": null,
+  "engine_type": "none",
+  "engine_type_evidence": null,
+  "engine_type_source": "rule:text",
+  "engine_year": null,
+  "engine_year_est": 1980,
+  "engine_year_est_reason": "antar originalmotor",
+  "engine_year_evidence": null,
+  "engine_year_source": null,
+  "equipment": {
+   "trailer": {
+    "evidence": "Finnmar 17 dc utan motor och ingen trailer",
+    "included": false
+   }
+  },
+  "hull": "cabin",
+  "hull_certain": true,
+  "hull_evidence": "Finmar 17 dc utan motor",
+  "hull_source": "rule:model",
+  "llm_reasons": [],
+  "needs_llm": false,
+  "red_flags": [],
+  "rules_version": 8,
+  "swap_offered": false
+ },
+ "first_seen": "2026-12-29T08:02:29+00:00",
+ "found_by": [
+  "kategori"
+ ],
+ "heading": "Finmar 17 dc utan motor",
+ "image": "https://images.blocketcdn.se/dynamic/default/item/29252146/ffa84bc5-c3c3-4153-b9af-da43c23d648b",
+ "image_urls": [
+  "https://images.blocketcdn.se/dynamic/default/item/29252146/ffa84bc5-c3c3-4153-b9af-da43c23d648b",
+  "https://images.blocketcdn.se/dynamic/default/item/29252146/46036651-1d67-4541-9c60-6f42856a82dd",
+  "https://images.blocketcdn.se/dynamic/default/item/29252146/089294c1-bee2-4167-bcc7-017fbd5211d3",
+  "https://images.blocketcdn.se/dynamic/default/item/29252146/3a2d1267-f747-4a01-b170-92e5e8e22b52"
+ ],
+ "last_seen": "2026-12-29T08:02:29+00:00",
+ "lat": 59.66,
+ "length_ft": 17,
+ "location": "Västerås",
+ "lon": 16.38,
+ "make": "Finnmaster",
+ "max_speed": null,
+ "motor_fuel": null,
+ "motor_size": null,
+ "motor_type": null,
+ "organisation_name": null,
+ "page": {
+  "description_chars": 66,
+  "fetched_ts": 1798531559216,
+  "text_sha": "e26dbb13cc89edab"
+ },
+ "price": 5000,
+ "price_history": [
+  {
+   "date": "2026-12-29",
+   "price": 5000
+  }
+ ],
+ "specs": {
+  "Bredd": "210 cm",
+  "Båtens plats": "Sverige",
+  "Längd i fot": "17 fot",
+  "Modell": "Finmar 17 dc",
+  "Modellår": "1980",
+  "Motor inkluderad": "Nej",
+  "Märke": "Finnmaster",
+  "Skrovmaterial": "Glasfiber",
+  "Typ": "Daycruiser"
+ },
+ "status": "active",
+ "url": "https://www.blocket.se/mobility/item/29252146",
+ "width_cm": 210,
+ "year": 1980
+}

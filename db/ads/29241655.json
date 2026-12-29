@@ -1,0 +1,97 @@
+{
+ "ad_id": 29241655,
+ "boat_class": "Hyttbåt",
+ "changed_ts": 1798468455000,
+ "dealer_segment": "Privat",
+ "extraction": {
+  "boat_year": 1990,
+  "boat_year_source": "spec",
+  "engine_hours": null,
+  "engine_hp": 60.0,
+  "engine_hp_source": "rule:text",
+  "engine_maker": "Tohatsu",
+  "engine_stroke": 4,
+  "engine_type": "outboard",
+  "engine_type_evidence": null,
+  "engine_type_source": "rule:spec",
+  "engine_year": 2024,
+  "engine_year_est": null,
+  "engine_year_est_reason": null,
+  "engine_year_evidence": "* Ny motor 2024 (Tohatsu 60 hk 4-takt) som är kopplad till plotter för att kunna se motortemperatur, laddning osv",
+  "engine_year_source": "rule:text",
+  "equipment": {
+   "plotter": {
+    "evidence": "* Ny motor 2024 (Tohatsu 60 hk 4-takt) som är kopplad till plotter för att kunna se motortemperatur, laddning osv",
+    "included": true
+   },
+   "stereo": {
+    "evidence": "* Stereo/högtalare med Bluetooth",
+    "included": true
+   }
+  },
+  "hull": "cabin",
+  "hull_certain": true,
+  "hull_evidence": "Härlig hyttbåt för alla väder!\nMycket båt i litet format! Spectrums grymma skrov som, n",
+  "hull_source": "rule:text",
+  "llm_reasons": [],
+  "needs_llm": false,
+  "red_flags": [],
+  "rules_version": 8,
+  "swap_offered": false
+ },
+ "first_seen": "2026-12-29T08:02:29+00:00",
+ "found_by": [
+  "kategori"
+ ],
+ "heading": "Härlig hyttbåt för alla väder!",
+ "image": "https://images.blocketcdn.se/dynamic/default/item/29241655/45d9f4f9-6edb-45a7-aee2-65c0f4ca1ff1",
+ "image_urls": [
+  "https://images.blocketcdn.se/dynamic/default/item/29241655/45d9f4f9-6edb-45a7-aee2-65c0f4ca1ff1",
+  "https://images.blocketcdn.se/dynamic/default/item/29241655/a87988d1-e34a-4b73-8685-de7c661da552",
+  "https://images.blocketcdn.se/dynamic/default/item/29241655/6e2509ae-1ba8-490a-923b-28881c8b7455",
+  "https://images.blocketcdn.se/dynamic/default/item/29241655/86ce7514-42c4-4e3b-aea2-e5fcd02290bb",
+  "https://images.blocketcdn.se/dynamic/default/item/29241655/db375026-b4db-45d7-b4da-5349ef1a34c7"
+ ],
+ "last_seen": "2026-12-29T08:02:29+00:00",
+ "lat": 57.92,
+ "length_ft": 17,
+ "location": "Klädesholmen",
+ "lon": 11.48,
+ "make": "Övriga",
+ "max_speed": null,
+ "motor_fuel": "Bensin",
+ "motor_size": 60.0,
+ "motor_type": "Utombordare",
+ "organisation_name": null,
+ "page": {
+  "description_chars": 1164,
+  "fetched_ts": 1798531557900,
+  "text_sha": "25d7db84719960ae"
+ },
+ "price": 100000,
+ "price_history": [
+  {
+   "date": "2026-12-29",
+   "price": 100000
+  }
+ ],
+ "specs": {
+  "Båtens plats": "Sverige",
+  "Drivmedel": "Bensin",
+  "Färg": "Vit",
+  "Längd i fot": "17 fot",
+  "Modellår": "1990",
+  "Motor inkluderad": "Ja",
+  "Motorstorlek": "60 hk",
+  "Motortillverkare": "Tohatsu",
+  "Motortyp": "Utombordare",
+  "Märke": "Övriga",
+  "Sittplatser": "2",
+  "Skrovmaterial": "Plast",
+  "Typ": "Hyttbåt"
+ },
+ "status": "active",
+ "url": "https://www.blocket.se/mobility/item/29241655",
+ "width_cm": 0,
+ "year": 1990
+}

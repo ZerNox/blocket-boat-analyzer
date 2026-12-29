@@ -1,7 +1,7 @@
 {
  "ad_id": 27660860,
  "boat_class": "Annat",
- "changed_ts": 1792839308000,
+ "changed_ts": 1798486914000,
  "dealer_segment": "Privat",
  "extraction": {
   "boat_year": 2008,
@@ -54,7 +54,7 @@
   "https://images.blocketcdn.se/dynamic/default/item/27660860/69035426-5bc7-461f-b012-18975c520eb9",
   "https://images.blocketcdn.se/dynamic/default/item/27660860/4c780132-c2fc-40f7-b429-aaecc63e5dde"
  ],
- "last_seen": "2026-12-23T08:02:34+00:00",
+ "last_seen": "2026-12-29T08:02:29+00:00",
  "lat": 57.86,
  "length_ft": 18,
  "llm": {
@@ -100,7 +100,7 @@
  "organisation_name": null,
  "page": {
   "description_chars": 326,
-  "fetched_ts": 1797667562535,
+  "fetched_ts": 1798531553412,
   "text_sha": "8ba8d985d4da906d"
  },
  "price": 125000,
@@ -129,7 +129,7 @@
   "Typ": "Annat",
   "Vikt": "820 kg"
  },
- "status": "inactive",
+ "status": "active",
  "url": "https://www.blocket.se/mobility/item/27660860",
  "width_cm": 2470,
  "year": 2008
