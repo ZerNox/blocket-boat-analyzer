@@ -56,7 +56,7 @@
   "https://images.blocketcdn.se/dynamic/default/item/29135330/8786e806-e2c9-427f-b375-58587243a334",
   "https://images.blocketcdn.se/dynamic/default/item/29135330/e7867859-2fb9-4b27-b52b-a82ce1e797dd"
  ],
- "last_seen": "2026-12-29T08:02:29+00:00",
+ "last_seen": "2026-12-30T08:02:29+00:00",
  "lat": 58.42,
  "length_ft": 17,
  "location": "Uddevalla",
@@ -69,7 +69,7 @@
  "organisation_name": null,
  "page": {
   "description_chars": 566,
-  "fetched_ts": 1797926755767,
+  "fetched_ts": 1798617950080,
   "text_sha": "43bf176539ef77cd"
  },
  "price": 72000,

@@ -1,7 +1,7 @@
 {
  "ad_id": 26903513,
  "boat_class": "Daycruiser",
- "changed_ts": 1790428195000,
+ "changed_ts": 1798575403000,
  "dealer_segment": "Privat",
  "extraction": {
   "boat_year": 1978,
@@ -22,8 +22,7 @@
   "equipment": {
    "trailer": {
     "evidence": "Örnvik 550 HT med motor och trailer",
-    "included": true,
-    "kmh": 30
+    "included": true
    }
   },
   "hull": "cabin",
@@ -58,11 +57,11 @@
   "https://images.blocketcdn.se/dynamic/default/item/26903513/2292c5a9-473f-4290-b539-88521380a9bc",
   "https://images.blocketcdn.se/dynamic/default/item/26903513/ebb786b6-e258-4088-9c05-2005ea7c7fab"
  ],
- "last_seen": "2026-11-25T08:02:58+00:00",
+ "last_seen": "2026-12-30T08:02:29+00:00",
  "lat": 59.95,
  "length_ft": 18,
  "llm": {
-  "at": "2026-10-27",
+  "at": "2026-12-30",
   "model": "qwen7b-q4km",
   "result": {
    "boat_year": 1978,
@@ -71,7 +70,7 @@
    "engine_maker": "Evinrude",
    "engine_type": "outboard",
    "engine_year": null,
-   "engine_year_evidence": "Motortyp: Utombordare",
+   "engine_year_evidence": "Ny el dragen i båten med möjlighet att ladda via USB och 12V, ledlampor i tak, lanternor, Ankar, fendrar osv följer med.",
    "equipment": {
     "ekolod": "not_mentioned",
     "elmotor": "not_mentioned",
@@ -91,7 +90,7 @@
     "vinterkapell": "not_mentioned"
    }
   },
-  "text_sha": "005320ed8ef29892"
+  "text_sha": "f34c79fce078f0b3"
  },
  "location": "Heby",
  "lon": 16.86,
@@ -103,11 +102,11 @@
  "not_in_search_since": "2026-11-26",
  "organisation_name": null,
  "page": {
-  "description_chars": 666,
-  "fetched_ts": 1794989223938,
-  "text_sha": "005320ed8ef29892"
+  "description_chars": 747,
+  "fetched_ts": 1798617948573,
+  "text_sha": "f34c79fce078f0b3"
  },
- "price": 29000,
+ "price": 19000,
  "price_history": [
   {
    "date": "2026-09-27",
@@ -124,6 +123,10 @@
   {
    "date": "2026-10-31",
    "price": 29000
+  },
+  {
+   "date": "2026-12-30",
+   "price": 19000
   }
  ],
  "specs": {
@@ -143,7 +146,7 @@
   "Toppfart": "20 knop",
   "Typ": "Daycruiser"
  },
- "status": "inactive",
+ "status": "active",
  "url": "https://www.blocket.se/mobility/item/26903513",
  "width_cm": 0,
  "year": 1978

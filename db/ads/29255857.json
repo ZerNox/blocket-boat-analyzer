@@ -1,0 +1,92 @@
+{
+ "ad_id": 29255857,
+ "boat_class": "Daycruiser",
+ "changed_ts": 1798535527000,
+ "dealer_segment": "Privat",
+ "extraction": {
+  "boat_year": 1986,
+  "boat_year_source": "spec",
+  "engine_hours": null,
+  "engine_hp": null,
+  "engine_hp_source": null,
+  "engine_maker": null,
+  "engine_stroke": null,
+  "engine_type": "none",
+  "engine_type_evidence": null,
+  "engine_type_source": "rule:text",
+  "engine_year": null,
+  "engine_year_est": 1986,
+  "engine_year_est_reason": "antar originalmotor",
+  "engine_year_evidence": null,
+  "engine_year_source": null,
+  "equipment": {
+   "kapell": {
+    "evidence": "Superfint kapell",
+    "included": true
+   },
+   "plotter": {
+    "evidence": "Plotter",
+    "included": true
+   }
+  },
+  "hull": "cabin",
+  "hull_certain": true,
+  "hull_evidence": "Nimbus 21dc",
+  "hull_source": "rule:model",
+  "llm_reasons": [],
+  "needs_llm": false,
+  "red_flags": [],
+  "rules_version": 8,
+  "swap_offered": true
+ },
+ "first_seen": "2026-12-30T08:02:29+00:00",
+ "found_by": [
+  "kategori"
+ ],
+ "heading": "Nimbus 21dc",
+ "image": "https://images.blocketcdn.se/dynamic/default/item/29255857/13abf9e8-d083-4df2-b8fc-15fbf635d5ea",
+ "image_urls": [
+  "https://images.blocketcdn.se/dynamic/default/item/29255857/13abf9e8-d083-4df2-b8fc-15fbf635d5ea",
+  "https://images.blocketcdn.se/dynamic/default/item/29255857/7c35c851-dd3c-4f28-85d4-95f1d9405374",
+  "https://images.blocketcdn.se/dynamic/default/item/29255857/b77f3efd-fb70-4fad-af1c-38c059840c46",
+  "https://images.blocketcdn.se/dynamic/default/item/29255857/7c4a1cc6-6629-48fa-854c-228af9b21fe5",
+  "https://images.blocketcdn.se/dynamic/default/item/29255857/8a765a24-dd98-4e06-94d7-941dcd59c1dc"
+ ],
+ "last_seen": "2026-12-30T08:02:29+00:00",
+ "lat": 59.41,
+ "length_ft": 21,
+ "location": "Vaxholm",
+ "lon": 18.31,
+ "make": "Nimbus",
+ "max_speed": null,
+ "motor_fuel": null,
+ "motor_size": null,
+ "motor_type": null,
+ "organisation_name": null,
+ "page": {
+  "description_chars": 222,
+  "fetched_ts": 1798617951302,
+  "text_sha": "0ce4c6468ee4bb8f"
+ },
+ "price": 40000,
+ "price_history": [
+  {
+   "date": "2026-12-30",
+   "price": 40000
+  }
+ ],
+ "specs": {
+  "Båtens plats": "Sverige",
+  "Längd i fot": "21 fot",
+  "Modell": "21dc",
+  "Modellår": "1986",
+  "Motor inkluderad": "Ja",
+  "Märke": "Nimbus",
+  "Skrovmaterial": "Glasfiber",
+  "Typ": "Daycruiser"
+ },
+ "status": "active",
+ "url": "https://www.blocket.se/mobility/item/29255857",
+ "width_cm": 0,
+ "year": 1986
+}
