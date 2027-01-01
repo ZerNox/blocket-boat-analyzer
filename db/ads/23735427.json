@@ -1,7 +1,7 @@
 {
  "ad_id": 23735427,
  "boat_class": "Hyttbåt",
- "changed_ts": 1795631853000,
+ "changed_ts": 1798707512000,
  "dealer_segment": "Privat",
  "extraction": {
   "boat_year": 1985,
@@ -55,7 +55,7 @@
   "https://images.blocketcdn.se/dynamic/default/item/23735427/97bdeac9-ad80-4d58-8f74-7c41de77beab",
   "https://images.blocketcdn.se/dynamic/default/item/23735427/6397be1a-83ea-41b2-9efd-4d57fd6748f5"
  ],
- "last_seen": "2026-12-31T08:02:31+00:00",
+ "last_seen": "2027-01-01T08:02:30+00:00",
  "lat": 58.34,
  "length_ft": 19,
  "location": "Vargön",
@@ -68,14 +68,18 @@
  "organisation_name": null,
  "page": {
   "description_chars": 120,
-  "fetched_ts": 1798445148868,
+  "fetched_ts": 1798790749837,
   "text_sha": "3461b768268cf76e"
  },
- "price": 7500,
+ "price": 5000,
  "price_history": [
   {
    "date": "2026-11-26",
    "price": 7500
+  },
+  {
+   "date": "2027-01-01",
+   "price": 5000
   }
  ],
  "specs": {

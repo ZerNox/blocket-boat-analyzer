@@ -63,6 +63,7 @@
  "motor_fuel": "Bensin",
  "motor_size": 90.0,
  "motor_type": "Utombordare",
+ "not_in_search_since": "2027-01-01",
  "organisation_name": null,
  "page": {
   "description_chars": 150,
@@ -93,7 +94,7 @@
   "Typ": "Daycruiser",
   "Vikt": "650 kg"
  },
- "status": "active",
+ "status": "inactive",
  "url": "https://www.blocket.se/mobility/item/27868829",
  "width_cm": 0,
  "year": 1989

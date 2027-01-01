@@ -1,7 +1,7 @@
 {
  "ad_id": 24301347,
  "boat_class": "Kabinbåt",
- "changed_ts": 1792080054000,
+ "changed_ts": 1798736489000,
  "dealer_segment": "Privat",
  "extraction": {
   "boat_year": 1990,
@@ -54,11 +54,11 @@
   "https://images.blocketcdn.se/dynamic/default/item/24301347/811ca9c5-4655-4dfb-aa07-b8bb69296fbb",
   "https://images.blocketcdn.se/dynamic/default/item/24301347/f782ff36-f499-4ab9-a889-386ab30dba7b"
  ],
- "last_seen": "2026-12-14T08:02:40+00:00",
+ "last_seen": "2027-01-01T08:02:30+00:00",
  "lat": 56.54,
  "length_ft": 20,
  "llm": {
-  "at": "2026-10-16",
+  "at": "2027-01-01",
   "model": "qwen7b-q4km",
   "result": {
    "boat_year": 1990,
@@ -87,7 +87,7 @@
     "vinterkapell": "not_mentioned"
    }
   },
-  "text_sha": "10b4dbb4f0220808"
+  "text_sha": "4b681045254ee849"
  },
  "location": "Älmhult",
  "lon": 14.2,
@@ -100,24 +100,29 @@
  "organisation_name": null,
  "page": {
   "description_chars": 233,
-  "fetched_ts": 1796889960721,
-  "text_sha": "10b4dbb4f0220808"
+  "fetched_ts": 1798790751304,
+  "text_sha": "4b681045254ee849"
  },
- "price": 26000,
+ "price": 25000,
  "price_history": [
   {
    "date": "2026-10-16",
    "price": 26000
+  },
+  {
+   "date": "2027-01-01",
+   "price": 25000
   }
  ],
  "specs": {
   "Båtens plats": "Sverige",
   "Längd i fot": "20 fot",
   "Modellår": "1990",
+  "Motor inkluderad": "Ja",
   "Märke": "H-Båt",
   "Typ": "Kabinbåt"
  },
- "status": "inactive",
+ "status": "active",
  "url": "https://www.blocket.se/mobility/item/24301347",
  "width_cm": 0,
  "year": 1990
