@@ -64,7 +64,7 @@
   "https://images.blocketcdn.se/dynamic/default/item/28629740/55e0eb63-2c89-4145-82c4-a9799dfc6dfd",
   "https://images.blocketcdn.se/dynamic/default/item/28629740/7cc26d5a-417d-49e3-a123-763bf0e6afd2"
  ],
- "last_seen": "2027-01-01T08:02:30+00:00",
+ "last_seen": "2027-01-02T08:02:32+00:00",
  "lat": 59.61,
  "length_ft": 18,
  "location": "Lindesberg",
@@ -77,9 +77,9 @@
  "not_in_search_since": "2026-12-13",
  "organisation_name": null,
  "page": {
-  "description_chars": 1149,
-  "fetched_ts": 1798185949511,
-  "text_sha": "8cb8e64887c3f9fe"
+  "description_chars": 1403,
+  "fetched_ts": 1798877148616,
+  "text_sha": "9dac37dce141545c"
  },
  "price": 85900,
  "price_history": [
